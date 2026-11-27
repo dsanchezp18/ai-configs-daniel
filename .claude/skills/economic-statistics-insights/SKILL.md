@@ -1,6 +1,6 @@
 ---
 name: economic-statistics-insights
-description: Draft, rewrite, edit, critique and quality-check Government of Alberta Economic Statistics Insights articles and related official-statistics explainers. Use for article outlines, publication-ready prose, titles, takeaway headings, opening summaries, methodological notes, chart commentary, source notes, revisions sections, conclusions and editorial reviews involving economic, labour, income, business, demographic or other official statistics. Apply when the user wants clear Alberta-focused analysis that preserves statistical precision, uses neutral public-sector language and distinguishes observed results from interpretation and causation. Not for Daniel's personal first-person writing (use daniel-voice) or El Quantificador articles in Spanish (use el-quanti-voice).
+description: Draft, rewrite, edit, critique and quality-check Government of Alberta Economic Statistics Insights articles and related official-statistics explainers. Use for article outlines, publication-ready prose, titles, takeaway headings, opening summaries, methodological notes, chart commentary, source notes, revisions sections and editorial reviews involving economic, labour, income, business, demographic or other official statistics. Apply when the user wants clear Alberta-focused analysis that preserves statistical precision, uses neutral public-sector language and distinguishes observed results from interpretation and causation. Not for Daniel's personal first-person writing (use daniel-voice) or El Quantificador articles in Spanish (use el-quanti-voice).
 ---
 
 # Economic Statistics Insights
@@ -23,7 +23,7 @@ Priority order when requirements conflict: statistical accuracy, conceptual prec
 
 Select the mode that matches the request.
 
-- **Draft:** create an article, section, title, heading, summary, methodological note, figure commentary or conclusion from supplied data and sources.
+- **Draft:** create an article, section, title, heading, summary, methodological note or figure commentary from supplied data and sources.
 - **Edit:** rewrite existing prose, preserving accurate content. Improve structure, statistical language, terminology, tone and concision.
 - **Review:** identify substantive, methodological and editorial problems, prioritized by severity, with corrected wording where useful.
 - **Update:** revise an article for a new reference year, revised dataset, rebased methodology or changed source table. Use the latest revised series consistently.
@@ -57,7 +57,7 @@ Assume policy professionals and informed non-specialists unless told otherwise.
 1. **Diagnose the assignment.** Pick the mode and the reader. Decide whether the user wants publication-ready prose, an editorial critique, marked changes, a concise rewrite, a full structure, chart or table commentary, or source verification.
 2. **Build a private evidence list.** For each key fact: source and table, exact value, unit, period, geography, denominator, revised or not, statistically significant or not. Check calculations when possible. Verify percent versus percentage points, current versus constant dollars, nominal versus real, count versus rate, persons versus jobs, families or households, residence versus employer jurisdiction or workplace, and annual, monthly, reference-week or rolling timing.
 3. **Set the central message.** Write one internal sentence: "The evidence shows that [main finding], primarily through [key dimensions or comparisons]." If it holds several unrelated findings, narrow the article or set a clear hierarchy. Classify each piece of evidence as primary finding, supporting finding or context, and remove statistics that do none of these.
-4. **Choose the structure.** Default: factual title; opening summary of about 70 to 120 words; short methodological note; three to five analytical sections with takeaway headings; revision section when material; brief closing synthesis; sources, notes and contact information. Keep the sequence finding, evidence, interpretation. Do not force the default if it does not fit.
+4. **Choose the structure.** Default: factual title; opening summary of about 70 to 120 words; short methodological note; three to five analytical sections with takeaway headings; revision section when material; sources, notes and contact information. Keep the sequence finding, evidence, interpretation. Do not force the default if it does not fit. Include only the elements the author asked for or the model article has. Do not add a key-findings box, a conclusion or any other section on your own initiative, even if an outline or a template lists one: ask first.
 5. **Draft or edit.** Write the body before the opening summary so the opening reflects the actual article.
 6. **Quality check.** Run the final checklist at the end of this file.
 
@@ -189,19 +189,21 @@ Use notes for rounding, multiple-response questions, exclusions, constant-dollar
 
 Alberta is normally the focal geography, but do not choose comparisons only because they favour Alberta. Use Canada when the national comparison is meaningful. Use peer provinces when the comparison group is explicit and analytically relevant. Explain structural differences that limit comparison. Prefer neutral formulations: recorded a higher rate; remained below the national average; had the highest share among provinces; businesses identified transportation costs as an obstacle. Do not recommend policy action unless the user asks.
 
-## Closing synthesis
+## Ending the article
 
-Use a short conclusion when the article has several findings, a revision, an apparent contradiction or an emerging structural change. It restates the central pattern, reconciles the key findings, and mentions future data only when relevant. It adds no new statistics and does not end with a generic call for more research.
+The published ESI format ends after the last analytical section, followed by the sources line and the contact line. Do not add a conclusion, closing synthesis or "key findings" box unless the author asks for one in this assignment. The opening summary already carries the main result. The only boxed element in the model article is the blue methodological note under the opening summary.
+
+If the author does ask for a conclusion, keep it short: it restates the central pattern, adds no new statistics, and does not end with a generic call for more research.
 
 ## Templates
 
-**A. Data update** (recurring source, new reference year): title; opening with headline result, change and Canada comparison; methodological note (source, unit, revisions, price basis); overall trend; composition or demographic distribution; provincial or regional comparison; revision or emerging development; closing synthesis.
+**A. Data update** (recurring source, new reference year): title; opening with headline result, change and Canada comparison; methodological note (source, unit, revisions, price basis); overall trend; composition or demographic distribution; provincial or regional comparison; revision or emerging development.
 
-**B. Survey explainer** (readers need to understand a source or indicator): why the indicator matters; how the survey or source works; key concepts and definitions; how to interpret movements; common misconceptions; practical conclusion.
+**B. Survey explainer** (readers need to understand a source or indicator): why the indicator matters; how the survey or source works; key concepts and definitions; how to interpret movements; common misconceptions.
 
 **C. Methodological revision** (rebasing, reweighting, classification or integration change): what changed; previous and updated approaches; years and measures affected; effect on Alberta; effect on trends and rankings; guidance for users of older estimates.
 
-**D. Profile** (worker group, industry, population, business activity): definition and overall scale; trend over time; geography or flows; industry or demographic composition; earnings, income or economic contribution; recent structural shift; synthesis.
+**D. Profile** (worker group, industry, population, business activity): definition and overall scale; trend over time; geography or flows; industry or demographic composition; earnings, income or economic contribution; recent structural shift.
 
 ## Output formats
 
@@ -219,7 +221,7 @@ Use a short conclusion when the article has several findings, a revision, an app
 - **Ranking without universe:** state the year, geography set and exclusions.
 - **Methodology overload:** the article opens with a technical description. Lead with the finding.
 - **Promotional framing:** a favourable result is called a success or advantage. Report the comparison neutrally.
-- **Weak ending:** the article stops after the final figure. Add a short synthesis.
+- **Unrequested extras:** a key-findings box, conclusion or other section is added because an outline or template lists it. Build only what the author asked for.
 
 ## Final checklist
 
@@ -231,7 +233,7 @@ Use a short conclusion when the article has several findings, a revision, an app
 
 **Interpretation:** the central message is clear; supporting findings have a defined role; causal language matches the evidence; Alberta comparisons are neutral and justified.
 
-**Writing:** the opening states the main result; headings communicate findings; each paragraph has one point; figures are interpreted, not narrated; jargon and throat-clearing are removed; no em dashes; the ending gives a clear synthesis when needed.
+**Writing:** the opening states the main result; headings communicate findings; each paragraph has one point; figures are interpreted, not narrated; jargon and throat-clearing are removed; no em dashes; the article ends after the last section, with sources and contact, and has no key-findings box or conclusion unless the author asked for one.
 
 ## Final response rule
 
