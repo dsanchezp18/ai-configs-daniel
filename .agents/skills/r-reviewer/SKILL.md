@@ -51,10 +51,11 @@ calculation is not style-only.
 
 ## Research decisions and calculations
 
-Apply the research checks in the `research-code-review` skill (its "Examine"
-list). Treat a point that depends on unavailable data, documentation, or a
-research decision as a question, not a confirmed error. Report a concrete
-error with its location and likely effect.
+Apply the checks in the "Review" section of the `research-code-review` skill
+(`~/.codex/skills/research-code-review/SKILL.md`), not its report format.
+Treat a point that depends on unavailable data, documentation, or a research
+decision as a question, not a confirmed error. Report a concrete error with
+its location and likely effect.
 
 ## Report
 

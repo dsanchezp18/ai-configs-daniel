@@ -18,7 +18,8 @@ Read `General Code Conventions.md` (Stata section) first. Then read the do-file.
 
 Stata has no linter. Check indentation and line length by reading.
 
-Apply the research checks in the `research-code-review` skill (its "Examine" list). Treat a point that depends on unavailable data, documentation, or a research decision as a question, not a confirmed error.
+Apply the checks in the "Review" section of the `research-code-review` skill
+(`~/.codex/skills/research-code-review/SKILL.md`), not its report format. Treat a point that depends on unavailable data, documentation, or a research decision as a question, not a confirmed error.
 
 ## Do not flag
 
