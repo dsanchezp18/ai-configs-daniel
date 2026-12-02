@@ -16,6 +16,8 @@ Keep the following folders separate by tool:
 - Codex skills: `.agents/skills/*/SKILL.md`
 - Codex agent metadata: `.agents/skills/*/agents/openai.yaml`
 
+The README section "Skills by theme" lists every skill grouped by theme.
+
 Use:
 
 - `r-investigacion-clara` for readable R research and replication in Spanish: read `.agents/skills/r-investigacion-clara/SKILL.md`;
