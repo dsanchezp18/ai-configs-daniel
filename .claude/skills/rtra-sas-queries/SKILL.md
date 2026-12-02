@@ -33,6 +33,33 @@ Use these sources in order:
 The log overrides assumptions. Do not repeat a failed pattern after the log
 has identified it.
 
+## Check for a published alternative first
+
+An RTRA submission costs queue time. Before writing one, check whether
+Statistics Canada already publishes the estimate. Do this once the required
+context above is established, and before drafting any SAS.
+
+1. Summarize the request as keywords: survey, measure, grouping variables,
+   geography, period, seasonal adjustment. Search with keywords, not a full
+   sentence.
+2. Search MapleStats (`search_tools`, then `plan_query` or `call_tool`) for
+   published tables on that measure.
+3. For each candidate table, compare it with the request on every dimension:
+   universe and exclusions, measure definition, seasonally adjusted or
+   unadjusted, geography, age or other group bands, reference period, and
+   frequency.
+4. Present the options to the user before writing SAS:
+   - an exact match, with table number, vector or URL, and reference period;
+   - close matches, each with the specific differences listed;
+   - the RTRA query, with the reason it is still needed (for example, a custom
+     age split, an industry subset, or a pooled period no table covers).
+5. Let the user choose. Write the RTRA program only if they choose it or no
+   table matches.
+
+A wrong shortcut is worse than none. Never call a table equivalent unless
+every dimension in step 3 matches. If MapleStats is unavailable, say so in
+one line and continue with the RTRA program.
+
 ## Designing the query
 
 Keep the program in this order:
@@ -195,6 +222,8 @@ requested macro call and confirm the expected CSV or SAS output files exist.
 
 Before handing a program to the user:
 
+0. Confirm the published-alternative check was done and the user chose RTRA,
+   or no table matched.
 1. Verify the source dataset against the official catalogue.
 2. Verify the program filename begins with the RTRA survey tag.
 3. Compare variable names, types, and codes against the record layout.
