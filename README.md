@@ -37,6 +37,31 @@ The roles are:
 - `simplifier` for overengineering review; and
 - `documentation-writer` for methodology and technical documentation.
 
+## Skills by theme
+
+Claude Code and Codex only find skills in one flat folder
+(`.claude/skills/<name>/` and `.agents/skills/<name>/`). The folders stay
+flat. This table groups the skills by theme. Add a new skill to the table
+when you create it.
+
+| Theme | Skills |
+|---|---|
+| Write R code | `r-investigacion-clara`, `r-coder`, `r-build-and-review` |
+| Review code | `r-reviewer`, `python-review`, `stata-do-review`, `research-code-review`, `simplifier` |
+| Check research | `replication-check`, `review-paper` |
+| Write and edit text | `daniel-voice`, `humanize`, `proofread`, `documentation-writer`, `bte-translations-eng` |
+| El Quantificador and LIDE | `el-quanti-voice`, `quantificador-chart-production`, `quantificador-viz-publishing`, `lide-social-media` |
+| Official statistics | `economic-statistics-insights`, `statcan-data-update`, `rtra-sas-queries`, `sri-reportes` |
+| Documents and slides | `pdf-reading`, `slides-from-text`, `workshop-transcript-lesson` |
+| Repository upkeep | `skills-sync`, `organize-folders` |
+
+`r-coder`, `r-reviewer`, and `r-build-and-review` are Claude agents under
+`.claude/agents/` and Codex skills under `.agents/skills/`.
+
+`research-code-review` covers a whole pipeline: it traces inputs through
+cleaning, estimation, and outputs. `python-review`, `stata-do-review`, and
+`r-reviewer` check one script against the code conventions.
+
 ## Working conventions
 
 Before changing code, read the applicable canonical standard and the relevant
