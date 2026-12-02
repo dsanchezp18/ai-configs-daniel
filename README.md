@@ -49,9 +49,10 @@ when you create it.
 | Write R code | `r-investigacion-clara`, `r-coder`, `r-build-and-review` |
 | Review code | `r-reviewer`, `python-review`, `stata-do-review`, `research-code-review`, `simplifier` |
 | Check research | `replication-check`, `review-paper` |
-| Write and edit text | `daniel-voice`, `humanize`, `proofread`, `documentation-writer`, `bte-translations-eng` |
+| Write and edit text | `daniel-voice`, `humanize`, `proofread`, `documentation-writer` |
 | El Quantificador and LIDE | `el-quanti-voice`, `quantificador-chart-production`, `quantificador-viz-publishing`, `lide-social-media` |
-| Official statistics | `economic-statistics-insights`, `statcan-data-update`, `rtra-sas-queries`, `sri-reportes` |
+| Official statistics | `economic-statistics-insights`, `statcan-data-update`, `rtra-sas-queries` |
+| Baker Tilly Ecuador | `bte-translations-eng`, `sri-reportes` |
 | Documents and slides | `pdf-reading`, `slides-from-text`, `workshop-transcript-lesson` |
 | Repository upkeep | `skills-sync`, `organize-folders` |
 
