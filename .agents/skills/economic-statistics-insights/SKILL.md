@@ -177,13 +177,14 @@ The figure carries the evidence. The prose carries interpretation. For each visu
 
 Chart commentary. Avoid: "British Columbia was 13.0%, Ontario was 12.5%, Manitoba was 12.3%, Saskatchewan was 11.6% and Alberta was 11.0%." Prefer: "Poverty rates exceeded 12% in British Columbia, Ontario and Manitoba. Alberta's rate was 11.0%, matching the national average and ranking lowest among the western provinces."
 
-**Figure titles** name the measure, geography, period, and unit or concept when needed. Example: "Percentage of persons in low income under the Market Basket Measure, Alberta and Canada, 2020 to 2024".
+**Figure titles** name the measure, geography, period, and unit or concept when needed, and are formatted in **bold** (including the "Figure N:" label). Example: "**Figure 1: Percentage of persons in low income under the Market Basket Measure, Alberta and Canada, 2020 to 2024**".
 
-**Source notes** include the official table number and the name of the organization that produced any calculations, taken from the user's material. Format:
+**Figure notes** use a leading asterisk (`*`) linked to an asterisk in the figure title, never a "Note:" label. Keep figure notes in regular (non-bold) text. Use notes for rounding, multiple-response questions, exclusions, constant-dollar year, reference-family definition, non-comparable regions and classification rules. Do not place core findings in notes.
 
-> Source: Statistics Canada table [number]; [organization] calculations.
+**Source notes** include the official table number and the name of the organization that produced any calculations, taken from the user's material. Always bold the **Source:** prefix, and use **Sources:** (bold) when there are two or more data sources. Format:
 
-Use notes for rounding, multiple-response questions, exclusions, constant-dollar year, reference-family definition, non-comparable regions and classification rules. Do not place core findings in notes.
+> **Source:** Statistics Canada, table [number]; [organization] calculations.
+> **Sources:** Statistics Canada, table [number]; [second source]; [organization] calculations.
 
 ## Alberta and public-sector framing
 
