@@ -1,0 +1,4 @@
+interface:
+  display_name: "Estándar de repo EQ"
+  short_description: "Ajusta el repo de un artículo a la plantilla de El Quantificador"
+  default_prompt: "Usa $quantificador-repo-standard para ajustar este repositorio al estándar de El Quantificador."
