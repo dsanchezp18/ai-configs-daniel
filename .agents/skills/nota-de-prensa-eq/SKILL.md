@@ -50,7 +50,21 @@ Extensión total: entre 350 y 500 palabras.
 
 1. Redactar y editar en un documento donde el usuario pueda comentar.
 2. Cuando esté aprobada, guardar una copia limpia como Google Doc en la carpeta Difusión en Prensa, solo con el texto para enviar (sin título interno ni notas internas). Nombre: `Nota de prensa - <tema> (<fecha>)`.
-3. Nunca enviar correos a periodistas: eso lo hace el usuario.
+3. Publicarla en la Sala de prensa del sitio (sección siguiente).
+4. Nunca enviar correos a periodistas: eso lo hace el usuario.
+
+## Publicar en el sitio
+
+Cuando la nota esté aprobada, se publica en la Sala de prensa de elquantificador.org (`/sala-de-prensa/`), en texto y en PDF. El repositorio es `quantificador`; su AGENTS.md tiene el detalle.
+
+1. Partir de `main` actualizado en una rama propia (por ejemplo `contenido/nota-prensa-<tema>`). No mezclar la nota con otros cambios del sitio.
+2. Crear el bundle `content/sala-de-prensa/<AAAA-MM-DD>-<slug>/index.md`, con la fecha de envío. Front matter: `title` (el titular, sin negrita), `date`, `slug` igual a la carpeta, `authors` (slug de `los-quantificadores`, por ejemplo `daniel-sanchez`) y `description` (el contexto del primer párrafo, sin la frase institucional).
+3. El cuerpo es el texto aprobado, tal cual: el encabezado `Quito, Ecuador (...).-` abre el primer párrafo, sin el titular repetido. Separar el enlace al artículo del bloque de contacto con `---`. Quitar los metadatos del documento (fecha del doc, menciones) y las líneas vacías con `\`. Corregir solo erratas evidentes y avisar cuáles, para corregirlas también en el documento original.
+4. Generar el PDF con `python scripts/build_notas_prensa.py`. Lo escribe en el mismo bundle desde ese `index.md`, con la plantilla `prensa/plantilla.typ` y la fuente y el logo de la revista. Si cambia el texto, volver a correrlo. Nunca editar el PDF a mano.
+5. Verificar: `hugo --minify --gc`, `python scripts/check_seo.py public` y `python scripts/check_llms_index.py public`. Mirar `/sala-de-prensa/` y la nota en escritorio y a 375 px, y el PDF renderizado.
+6. Abrir el pull request contra `main`. Push con la credencial de `dsanchezp18` como indica el AGENTS.md del sitio.
+
+Una fecha futura no se publica hasta el primer deploy de ese día (Hugo usa UTC). Sirve para respetar un embargo. El correo y el teléfono de contacto quedan públicos en la página y en el PDF.
 
 ## Aviso a medios (opcional)
 
