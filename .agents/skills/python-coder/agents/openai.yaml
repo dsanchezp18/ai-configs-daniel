@@ -1,0 +1,4 @@
+interface:
+  display_name: "Python Coder"
+  short_description: "Write one Python script in the repo's house style"
+  default_prompt: "Use $python-coder to write or revise one Python script following the project conventions."

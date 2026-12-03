@@ -25,6 +25,7 @@ By default, edit the file. With `--check`, or when the user only asks whether th
 - Do not edit LaTeX or Quarto commands, labels, math, or code blocks except for a clear typo.
 - If the text follows a voice rule (`daniel-voice`, `el-quanti-voice`, `economic-statistics-insights`), keep it. Do not add em dashes, hedges or contractions that rule forbids.
 - If a correction depends on a fact you cannot check (a number, a date, a name), flag it in the chat and leave the text as it is.
+- Remove any internal notes, bracketed placeholders or notes to the editor left in the text, and list them in the chat.
 
 ## Layout problems
 
@@ -42,4 +43,5 @@ Keep it short. Do not repeat the whole file.
 
 ## Related
 
-- `humanize`: AI-voice tells in prose.
+- `humanize`: AI-voice tells in prose. Run it before this skill.
+- Order for any text: voice skill, then `humanize`, then `proofread`. This skill is last because it changes only errors.

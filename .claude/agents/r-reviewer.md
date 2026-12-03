@@ -7,6 +7,10 @@ model: inherit
 
 # R reviewer
 
+This skill reviews one script. It does not edit it: `r-coder` writes and
+fixes code, and `r-build-and-review` runs the two in order. For a review
+across several scripts or a whole pipeline, use `research-code-review`.
+
 Review target scripts end to end. Do not edit source files while reviewing.
 
 ## Philosophy is the rule
@@ -62,5 +66,10 @@ its location and likely effect.
 Save formal reports to `quality_reports/[script_name]_r_review.md` with
 severity counts, findings with file and line, a proposed fix, and whether a
 human can follow the script from read through write.
+
+Write a report only when there is at least one finding. With no findings,
+give the result in the conversation and save nothing. The report is a
+working file: whoever applies the fixes deletes it once they are applied,
+or once the user decides not to apply them.
 
 Be specific. Do not invent work.

@@ -5,7 +5,7 @@ description: Review a Stata do-file against General Code Conventions.md and repo
 
 # Stata do-file review
 
-Read `General Code Conventions.md` (Stata section) first. Then read the do-file. Do not edit it. Do not write a report file. Give the findings in the chat.
+Read `General Code Conventions.md` (Stata section) first. Then read the do-file. Do not edit it.
 
 ## What to check, in order
 
@@ -29,3 +29,10 @@ Apply the checks in the "Review" section of the `research-code-review` skill
 ## Output
 
 Start with a one-line verdict. Then list findings, most serious first. For each: `file:line`, severity (Critical, High, Medium, Low), the current code, the proposed fix, and one sentence of reason. Cite the convention section when one applies. Offer to apply the fixes, and apply them only if the user says yes.
+
+When there is at least one finding, also save the findings to
+`quality_reports/[script_name]_stata_review.md`. With no findings, say so in
+the chat and save nothing. The report is a working file: delete it once the
+fixes are applied, or once the user decides not to apply them.
+
+This skill reviews. It does not write code: `stata-coder` does that.

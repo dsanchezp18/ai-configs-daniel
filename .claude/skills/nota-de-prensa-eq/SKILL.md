@@ -42,7 +42,7 @@ Extensión total: entre 350 y 500 palabras.
 
 - Cada cifra coincide con el artículo.
 - Cada enlace se abrió y lleva a la página correcta. Nunca poner un enlace sin verificarlo. Si un sitio no se puede abrir, decirlo.
-- Fecha, cita, teléfono y correo completos o marcados entre corchetes.
+- Fecha, cita, teléfono y correo completos. Si falta uno, pídelo en el chat antes de entregar.
 - Sin raya larga ni fórmulas de contraste.
 - No reproducir textos de otras notas de prensa: los modelos solo se describen y se enlazan.
 
@@ -69,3 +69,15 @@ Una fecha futura no se publica hasta el primer deploy de ese día (Hugo usa UTC)
 ## Aviso a medios (opcional)
 
 Para lanzamientos grandes (informe anual, resultados de un concurso, webinar), escribir además un aviso 3 a 7 días antes con los bloques QUÉ, QUIÉNES (voceros con cargo), CUÁNDO (fecha, hora y zona horaria) y DÓNDE o cómo seguirlo.
+
+## Revisión final
+
+Antes de entregar el texto, sigue este orden:
+
+1. Esta skill escribe o reescribe el texto.
+2. `humanize` quita las frases típicas de IA.
+3. `proofread` corrige errores. Va al final porque solo cambia errores.
+
+El texto entregado no lleva notas internas, comentarios para el editor,
+marcadores pendientes ni advertencias que nadie pidió. Las dudas y los puntos
+que no pudiste verificar van en el chat, no en el texto.

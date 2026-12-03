@@ -1,12 +1,12 @@
 ---
 name: lide-social-media
-description: Todo el trabajo de redes sociales de El Quantificador y LIDE en LinkedIn, X, Instagram y Facebook. Redactar textos a partir de gráficos, análisis o convocatorias; hacer artes y carruseles; programar, publicar y corregir posts; y dar likes y reposts desde las otras cuentas. Valida X (280 caracteres ponderados) e Instagram (sin enlaces, máximo 5 hashtags).
+description: Publicar, corregir y amplificar los posts de El Quantificador y LIDE en LinkedIn, X, Instagram y Facebook a partir del paquete que deja lide-social-package. Publica con el navegador, da likes y reposts desde las otras cuentas, corrige posts y actualiza los enlaces en el sitio y el catálogo. No redacta textos ni hace artes: eso lo hace lide-social-package.
 ---
 
 # Redes sociales de El Quantificador y LIDE
 
-Una sola skill para todo el flujo: texto, arte, publicación, corrección y
-amplificación.
+Esta skill publica, corrige y amplifica. No redacta textos ni hace artes:
+`lide-social-package` prepara el paquete y esta skill lo publica tal cual.
 
 Responde en español, con tuteo y sin rayas largas (em dashes). Daniel suele
 delegar todo ("ya sabes todo tú"). Decide los detalles, haz el trabajo y
@@ -14,12 +14,10 @@ reporta al final.
 
 Archivos de apoyo:
 
-- `references/platform-spec.md`: reglas de texto por red. Léelo antes de
-  redactar.
 - `references/social-media-runbook.md`: paso a paso de publicación y
   amplificación, y criterios para detenerse.
-- `scripts/validate_x_posts.py` y `scripts/validate_instagram_caption.py`:
-  validan los textos de X e Instagram.
+- Las reglas de texto por red y los validadores de X e Instagram están en
+  `lide-social-package`.
 
 ## 1. Cuentas
 
@@ -33,102 +31,27 @@ Archivos de apoyo:
 El Quantificador también tiene Threads (@elquantificador) y Bluesky
 (elquantificador.bsky.social). Úsalos solo si Daniel los pide.
 
-Otros datos fijos:
+Meta business_id: 1285696443612615.
 
-- Meta business_id: 1285696443612615.
-- Correo de becas: capacitaciones@laboratoriolide.org.
-- Página de cursos: elquantificador.org/talleres.
-- Donaciones: Givebutter. El enlace está en la página de cada curso en el
-  repo `adminlide/quantificador`.
+## 2. El paquete
 
-## 2. Texto
+Publica solo desde la carpeta que dejó `lide-social-package`, en
+`C:\Users\Daniel\Documents\Claude\Scheduled\<tema>\`:
 
-Sigue `references/platform-spec.md`. Lo esencial:
+- `textos.md`: el texto exacto de cada red, entre `--- inicio ---` y
+  `--- fin ---`. Cópialo tal cual. No lo reescribas, no lo resumas y no
+  agregues emojis, hashtags ni menciones. Solo puedes ajustar cómo se escribe
+  la mención de LinkedIn en el autocompletado.
+- Las imágenes JPG numeradas en orden y el PDF del carrusel para LinkedIn.
 
-- Di qué significa el gráfico, no todo lo que contiene. Abre con el hallazgo.
-- Para cada patrón empírico, busca la explicación con mejor respaldo y dila
-  directamente. No uses frases como "los datos no permiten" en lugar de una
-  explicación. Si no hay fuente, pídela o limítate al hallazgo verificado.
-- Nunca inventes cifras, fuentes, autores ni fechas. Conserva unidades,
-  periodos y grupos de comparación.
-- Da crédito al autor del análisis: hallazgo, análisis, autor, El
-  Quantificador / LIDE. LIDE no es el protagonista de un post de datos.
-- Un texto distinto por red. No copies el de una red en otra.
-- Si Daniel entrega un texto final, solo corrige ortografía y lectura. No
-  agregues matices ni advertencias.
-- Promociones (New Dimensions, cursos) van separadas del hallazgo.
-- Español natural de Ecuador. Sin "Desde LIDE queremos compartir", sin
-  lenguaje de ONG ni de marketing, pocos o ningún emoji.
+Si falta un archivo, detente en las redes que lo necesitan y avísalo. Si no
+hay paquete, pide a Daniel que lo prepare con `lide-social-package`.
 
-Reglas por red:
+Si el texto enlaza a una página del sitio, comprueba antes de publicar que la
+página ya está en línea (con `lide-web-review`, o viendo que la URL responde
+200). Una vista previa rota de LinkedIn o Facebook queda en caché.
 
-| Red | Largo | Enlaces | Hashtags |
-|---|---|---|---|
-| LinkedIn | 80 a 180 palabras | Sí, enlace completo | 0 a 3 |
-| X | 280 caracteres ponderados por post, un tema por post en hilos | Sí (cuenta como 23) | 0 a 2 |
-| Instagram | 50 a 120 palabras, un solo texto aunque sea carrusel | Nunca. Usa "link en la bio" | 3 a 5, máximo 5, al final |
-| Facebook | 70 a 160 palabras | Sí, el enlace directo va aquí | 0 a 3 |
-
-Valida antes de publicar:
-
-```
-python scripts/validate_x_posts.py posts.json
-python scripts/validate_instagram_caption.py caption.txt
-```
-
-El validador de X necesita el paquete de Python `regex` (`pip install regex`).
-`posts.json` es una lista de textos. `caption.txt` es el texto de Instagram en
-UTF-8. Corrige y vuelve a validar hasta que pasen.
-
-### Texto base para cursos (Facebook)
-
-```
-¿<Gancho en forma de pregunta>? Abrimos una nueva edición del curso gratuito de El Quantificador y LIDE.
-
-Del <fechas>, de 19:30 a 20:30 (hora de Quito, Lima y Bogotá). Son <n> clases en vivo por YouTube para <objetivo>.
-
-Si está dentro de tus posibilidades, apoya esta iniciativa con una donación voluntaria desde $5 y accede a las grabaciones, a las clases por Teams y al certificado. Si no puedes donar, pide una beca escribiendo a capacitaciones@laboratoriolide.org.
-
-Inscríbete gratis: <enlace de Luma>
-Más información: elquantificador.org/talleres
-
-#AnalíticaDeDatos #CursoGratuito #Ecuador #ElQuantificador #LaboratorioLIDE
-```
-
-- Instagram: quita los dos enlaces y pon "Inscríbete con el link en la bio."
-- LinkedIn: menciona a @LIDE, usa el enlace completo
-  https://elquantificador.org/talleres y quita los hashtags.
-- X: versión corta con @LaboratorioLIDE y el enlace de Luma.
-- Menciona siempre la donación desde $5. Alonso lo pidió para que nadie
-  piense que tiene que pagar mucho.
-
-## 3. Artes
-
-- Hazlos en Claude Design (artifact de tipo Design), no en Canva. Daniel
-  encontró que los de Canva se ven "muy AI".
-- Carrusel de 3 artes en 1080 × 1350.
-- Colores de El Quantificador: azul #006b8f (oscuro #00566f), rojo de
-  categoría #a8363d. Colores del logo: cian #00a1cb, rojo #d54d54, naranja
-  #ef9f4e, pizarra #647a8f. Letra Open Sans.
-- Fondo blanco con letras azules. Mayúscula solo al inicio de la frase. Sin
-  emoji.
-- El nombre del curso va grande, en una sola línea si cabe. Horarios, fechas
-  y "clases en vivo" también van grandes. Los logos de El Quantificador y LIDE
-  van grandes. La regla de Alonso: todo lo importante se tiene que leer en un
-  teléfono.
-- En un calendario pon el mes bajo cada número ("Dic"), no "Clase 1".
-- Para gráficos de datos, sigue `HOUSE_STYLE.md` y `AGENTS.md` del repo
-  `graficos-el-quantificador`.
-- Exporta cada arte a JPG 1080 × 1350 con Playwright desde el HTML del board.
-  Cambia las rutas `/_blob/` por rutas locales. Une los JPG en un PDF con PIL
-  para LinkedIn.
-- Reels: video vertical de 1080 × 1920. Si el diseño es 1080 × 1350, ponlo
-  dentro de un lienzo 1080 × 1920 con margen de marca. Deja texto y logos lejos
-  de los bordes y de los controles de abajo.
-- Si Daniel quiere las imágenes en el iPhone, mándale los JPG con
-  SendUserFile.
-
-## 4. Publicar
+## 3. Publicar
 
 - Publica siempre desde El Quantificador, nunca desde LIDE.
 - Instagram: laboratoriolide va como colaborador solo en los posts que
@@ -147,9 +70,10 @@ Más información: elquantificador.org/talleres
 - X: hasta 4 imágenes por post.
 - Si piden publicar "mañana" sin hora, usa las 12:30, hora de Quito.
 - Después de publicar, confirma el aviso de éxito y guarda el enlace de cada
-  post.
+  post en `enlaces.json`, en la carpeta del paquete (`null` en las redes que
+  no salieron). Otras tareas leen ese archivo.
 
-## 5. Likes y reposts
+## 4. Likes y reposts
 
 Patrón de los posts anteriores. Si hay duda, abre un post viejo y mira quién
 reaccionó y quién compartió.
@@ -173,7 +97,7 @@ reaccionó y quién compartió.
 - Al terminar, deja otra vez a El Quantificador como identidad activa en cada
   red.
 
-## 6. Navegador (Claude in Chrome)
+## 5. Navegador (Claude in Chrome)
 
 - Puede haber varios Chrome conectados, y cuál tiene las sesiones de X, Meta,
   LinkedIn e Instagram cambia. Revisa cuál tiene las sesiones iniciadas. Si
@@ -202,9 +126,10 @@ reaccionó y quién compartió.
   detente y pide a Daniel que lo resuelva. Nunca los resuelvas.
 - Cierra las pestañas que abriste. Deja las sesiones iniciadas.
 
-## 7. Corregir un post
+## 6. Corregir un post
 
-1. Corrige el board en Claude Design. Exporta otra vez los JPG y el PDF.
+1. Pide los archivos corregidos a `lide-social-package`. Usa los de la
+   carpeta del paquete.
 2. LinkedIn programado: Edit post > quita el documento > Add a document >
    sube el PDF nuevo con su título > Schedule. Si piden publicar ya, en la
    lista de posts programados elige "Post now".
@@ -217,7 +142,7 @@ reaccionó y quién compartió.
    otro.
 6. Repite los likes y reposts.
 
-## 8. Actualizar el sitio web
+## 7. Actualizar el sitio web
 
 El repo `adminlide/quantificador` guarda datos que dependen de los posts:
 
@@ -229,9 +154,10 @@ El repo `adminlide/quantificador` guarda datos que dependen de los posts:
   enlace real del post de LinkedIn (`LinkedIn Link`) antes de marcar un
   gráfico como `published`.
 
-Sigue el `AGENTS.md` de cada repo para cualquier cambio.
+Sigue el `AGENTS.md` de cada repo para cualquier cambio. Para confirmar que
+una página o visualización ya está en línea, usa `lide-web-review`.
 
-## 9. Cuándo detenerse
+## 8. Cuándo detenerse
 
 Detente y pregunta si falta el arte, el video o el enlace oficial; si no
 encuentras el post exacto; si la cuenta activa no coincide; si una acción no
@@ -239,7 +165,7 @@ cambia de estado; o si la plataforma ofrece una acción distinta de la pedida
 (por ejemplo "Quote" o "Create post" en un flujo de likes). La lista completa
 está en `references/social-media-runbook.md`.
 
-## 10. Reporte final
+## 9. Reporte final
 
 Una línea por red y cuenta: qué quedó publicado y su enlace, qué likes y
 reposts se hicieron, quién tiene que aceptar algo (la colaboración de

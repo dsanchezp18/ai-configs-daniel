@@ -333,6 +333,9 @@ Formal findings include the file and line number, category, severity
 (Critical, High, Medium, or Low), current code, proposed fix, and
 rationale. Reviewers do not edit source files. Save formal reports to
 `quality_reports/[script_name]_stata_review.md`.
+A report is a working file, not a deliverable. Do not write one when
+there are no findings; say so in the conversation. Once its findings
+are fixed, or the user has decided not to fix them, delete it.
 
 ### 13. Known pitfalls
 
@@ -687,6 +690,9 @@ Formal findings include the file and line number, category, severity
 (Critical, High, Medium, or Low), current code, proposed fix, and
 rationale. Reviewers do not edit source files. Save formal reports to
 `quality_reports/[script_name]_python_review.md`.
+A report is a working file, not a deliverable. Do not write one when
+there are no findings; say so in the conversation. Once its findings
+are fixed, or the user has decided not to fix them, delete it.
 
 ### 13. Known pitfalls
 
@@ -1007,6 +1013,9 @@ Formal findings include the file and line number, category, severity
 (Critical, High, Medium, or Low), current code, proposed fix, and
 rationale. Reviewers do not edit source files. Save formal reports to
 `quality_reports/[script_name]_julia_review.md`.
+A report is a working file, not a deliverable. Do not write one when
+there are no findings; say so in the conversation. Once its findings
+are fixed, or the user has decided not to fix them, delete it.
 
 ### 13. Known pitfalls
 

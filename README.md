@@ -46,11 +46,11 @@ when you create it.
 
 | Theme | Skills |
 |---|---|
-| Write R code | `r-investigacion-clara`, `r-coder`, `r-build-and-review` |
+| Write code | `r-coder`, `r-build-and-review`, `r-investigacion-clara`, `python-coder`, `stata-coder` |
 | Review code | `r-reviewer`, `python-review`, `stata-do-review`, `research-code-review`, `simplifier` |
 | Check research | `replication-check`, `review-paper` |
 | Write and edit text | `daniel-voice`, `humanize`, `proofread`, `documentation-writer` |
-| El Quantificador and LIDE | `el-quanti-voice`, `nota-de-prensa-eq`, `quantificador-chart-production`, `quantificador-viz-publishing`, `quantificador-repo-standard`, `lide-social-media` |
+| El Quantificador and LIDE | `el-quanti-voice`, `nota-de-prensa-eq`, `quantificador-chart-production`, `quantificador-viz-publishing`, `quantificador-repo-standard`, `lide-social-package`, `lide-social-media`, `lide-web-review` |
 | Official statistics | `economic-statistics-insights`, `statcan-data-update`, `rtra-sas-queries`, `canada-data-search`, `ecuador-data-search` |
 | Baker Tilly Ecuador | `bte-translations-eng`, `sri-reportes` |
 | Documents and slides | `pdf-reading`, `slides-from-text`, `workshop-transcript-lesson` |
@@ -62,6 +62,21 @@ when you create it.
 `research-code-review` covers a whole pipeline: it traces inputs through
 cleaning, estimation, and outputs. `python-review`, `stata-do-review`, and
 `r-reviewer` check one script against the code conventions.
+
+Each writer has a matching reviewer: `r-coder` and `r-reviewer`,
+`python-coder` and `python-review`, `stata-coder` and `stata-do-review`.
+`r-build-and-review` runs the R pair in order. `r-investigacion-clara` writes
+Spanish-language R for LIDE projects.
+
+Text goes through the same final pass: the voice skill writes it, then
+`humanize`, then `proofread`. The delivered text has no internal notes or
+caveats nobody asked for.
+
+LIDE social media has two steps. `lide-social-package` writes the texts,
+makes the artwork and saves both to one folder. `lide-social-media` publishes
+from that folder, gives likes and reposts, and corrects posts.
+`lide-web-review` checks what is live on elquantificador.blog and
+laboratoriolide.org.
 
 ## Working conventions
 

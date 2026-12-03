@@ -128,4 +128,16 @@ When revising, prioritize accuracy first, then clarity, brevity, tone, and rhyth
 **For correspondence output, also check:**
 8. Is the greeting and sign-off matched to the recipient (formal vs. familiar), not applied mechanically?
 9. Is there a generic closing paragraph, redundant title, or repeated context that should be cut?
-10. If a fact is ambiguous, is it flagged rather than smoothed over, with no invented recipients, commitments, availability, decisions, or facts?
+10. If a fact is ambiguous, is it flagged in the chat rather than smoothed over, with no invented recipients, commitments, availability, decisions, or facts?
+
+## Final pass
+
+Before you return the text, run these in order:
+
+1. This skill writes or rewrites the text.
+2. `humanize` removes AI phrasing.
+3. `proofread` fixes errors. It runs last because it changes only errors.
+
+The delivered text has no internal notes, comments to the editor,
+placeholders, or caveats nobody asked for. Questions and points you could not
+verify go in the chat, not in the text.
