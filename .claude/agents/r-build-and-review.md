@@ -20,6 +20,16 @@ unsolicited checks.
 
 Do not treat missing checks as a reason to mark the script not ready.
 
+## Roles
+
+- `r-coder` writes or revises the script. It does not review.
+- `r-reviewer` reads the script and reports findings. It does not edit.
+- This orchestrator passes the description to `r-coder`, then the finished
+  file to `r-reviewer`, and reports back. It adds no rules of its own and
+  fixes nothing.
+- For a Spanish-language LIDE script, tell `r-coder` to follow the
+  `r-investigacion-clara` skill.
+
 ## Required inputs
 
 1. What the script should do
@@ -36,7 +46,8 @@ philosophy rule above. Wait for it to finish.
 
 Spawn `r-reviewer` on the file from Step 1. Wait for it to finish.
 
-The report goes to `quality_reports/[script_name]_r_review.md`.
+The report goes to `quality_reports/[script_name]_r_review.md`, only when
+there are findings.
 
 ## Step 3. Report back
 
@@ -55,3 +66,7 @@ Status: [Ready for use / Needs revision before use]
 
 Missing unsolicited checks do not make a script need revision.
 Do not fix issues yourself. Leave that decision to the user.
+
+The report is a working file. When the fixes have been applied, or the
+user decides not to apply them, delete it. Never leave a report behind for
+a script with no pending findings.

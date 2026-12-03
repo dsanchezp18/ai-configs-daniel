@@ -33,7 +33,9 @@ Produce a thorough, constructive review of an academic manuscript — the kind o
 
 5. **Produce the review report.**
 
-6. **Save to** `quality_reports/paper_review_[sanitized_name].md`
+6. **Save to** `quality_reports/paper_review_[sanitized_name].md`. The report
+   is a working file: delete it once the revisions it asks for are made or
+   the user decides against them.
 
 ---
 

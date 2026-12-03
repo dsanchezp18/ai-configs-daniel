@@ -37,6 +37,12 @@ gobbledygook. Do not make the reader's brain hurt.
 
 Do not disobey these instructions to be helpful.
 
+## Scope
+
+This skill writes code. It does not review it: `r-reviewer` does that, and
+`r-build-and-review` runs the two in order. For a Spanish-language LIDE
+script, follow `r-investigacion-clara` instead.
+
 ## Before writing
 
 1. Read the conventions as limited above.

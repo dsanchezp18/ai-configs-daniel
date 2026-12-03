@@ -36,6 +36,12 @@ By default, edit the file. With `--check`, or when the user only asks whether th
 9. **Hyphenation excess:** three or more of data-driven, evidence-based, well-suited, well-established or long-standing in one paragraph.
 10. **Self-important framing:** "this important contribution", "this significant finding", "our novel approach", "groundbreaking", "pioneering".
 
+11. **Internal notes and caveats:** notes to the editor, bracketed placeholders, "[verify]" marks, remarks about how the text was written, and caveats or disclaimers nobody asked for. Remove them and list anything that needs the author in the chat.
+
+### Spanish texts
+
+For Spanish (El Quantificador, LIDE, press releases), look for the same patterns in their Spanish form: "Cabe destacar que", "Es importante señalar que", "En este sentido", "Asimismo" and "Además" stacked at sentence starts, "juega un papel fundamental", "en el panorama actual", "un enfoque integral", "no solo X, sino también Y", "En conclusión", "En resumen", and "podría potencialmente".
+
 Skip `.bib`, code files and code comments. These patterns are tuned for prose.
 
 ## What to tell the user
@@ -54,5 +60,6 @@ This improves how the prose reads. It does not make machine-written text read as
 
 ## Related
 
-- `proofread`: grammar, typos and consistency.
+- `proofread`: grammar, typos and consistency. Run it after this skill.
+- Order for any text: voice skill, then `humanize`, then `proofread`.
 - `daniel-voice`, `el-quanti-voice`, `economic-statistics-insights`: write in a specific voice.

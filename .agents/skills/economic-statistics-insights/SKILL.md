@@ -239,3 +239,15 @@ If the author does ask for a conclusion, keep it short: it restates the central 
 ## Final response rule
 
 Give the user the requested deliverable directly, with no generic praise, promotional commentary or long account of the editing process. If a fact or method remains unverified, say so plainly and name what is needed to resolve it.
+
+## Final pass
+
+Before you return the text, run these in order:
+
+1. This skill writes or rewrites the text.
+2. `humanize` removes AI phrasing.
+3. `proofread` fixes errors. It runs last because it changes only errors.
+
+The delivered text has no internal notes, comments to the editor,
+placeholders, or caveats nobody asked for. Questions and points you could not
+verify go in the chat, not in the text.

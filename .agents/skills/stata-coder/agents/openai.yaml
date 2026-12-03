@@ -1,0 +1,4 @@
+interface:
+  display_name: "Stata Coder"
+  short_description: "Write one Stata do-file in the repo's house style"
+  default_prompt: "Use $stata-coder to write or revise one Stata do-file following the project conventions."
