@@ -50,7 +50,7 @@ when you create it.
 | Review code | `r-reviewer`, `python-review`, `stata-do-review`, `research-code-review`, `simplifier` |
 | Check research | `replication-check`, `review-paper` |
 | Write and edit text | `daniel-voice`, `humanize`, `proofread`, `documentation-writer` |
-| El Quantificador and LIDE | `el-quanti-voice`, `quantificador-chart-production`, `quantificador-viz-publishing`, `lide-social-media` |
+| El Quantificador and LIDE | `el-quanti-voice`, `nota-de-prensa-eq`, `quantificador-chart-production`, `quantificador-viz-publishing`, `lide-social-media` |
 | Official statistics | `economic-statistics-insights`, `statcan-data-update`, `rtra-sas-queries` |
 | Baker Tilly Ecuador | `bte-translations-eng`, `sri-reportes` |
 | Documents and slides | `pdf-reading`, `slides-from-text`, `workshop-transcript-lesson` |

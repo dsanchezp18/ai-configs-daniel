@@ -1,0 +1,4 @@
+interface:
+  display_name: "Nota de prensa EQ"
+  short_description: "Redacta y revisa notas de prensa de El Quantificador"
+  default_prompt: "Usa $nota-de-prensa-eq para escribir la nota de prensa de este artículo de El Quantificador."
