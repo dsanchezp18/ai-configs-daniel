@@ -14,6 +14,10 @@ allowed-tools:
 
 Produce a thorough, constructive review of an academic manuscript — the kind of report a top-journal referee would write.
 
+This skill reads the manuscript only. To check whether the code produces the
+reported results, use `replication-check`. To fix the prose itself, use
+`humanize` and then `proofread`.
+
 **Input:** `$ARGUMENTS` — path to a paper (.tex, .pdf, or .qmd), or a filename in `master_supporting_docs/`.
 
 ---

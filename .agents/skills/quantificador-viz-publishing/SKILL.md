@@ -47,6 +47,12 @@ orden de trabajo y las trampas ya conocidas.
    La fila debe estar `published`, con fecha, enlace de LinkedIn, imagen y
    `Description`. Si falta algo, repórtalo y detente: no inventes esos campos.
 
+   Excepción: en un lanzamiento programado, la página sale antes que los
+   posts. La fila sigue en `draft`, sin enlace de LinkedIn, y el pull request
+   del sitio se fusiona temprano el día del lanzamiento. El enlace y el paso a
+   `published` se agregan después de los posts (sección 7 de
+   `lide-social-media`). En ese caso, salta el paso 2.
+
 2. **Comprueba el enlace de LinkedIn.** Abre
    `https://www.linkedin.com/embed/feed/update/urn:li:<activity|share|ugcPost>:<id>`
    con el identificador del enlace del catálogo. Debe responder 200. Un enlace
@@ -148,6 +154,14 @@ orden de trabajo y las trampas ya conocidas.
   otra página en `git status` es un fallo.
 - **Archivos bloqueados en Windows.** Un servidor de Hugo abierto mantiene los
   archivos de `static/`. Detenlo antes de reemplazar PDF o imágenes.
+- **Páginas con fecha futura.** Hugo no publica una página con fecha futura
+  (en UTC) y Netlify solo reconstruye el sitio con un push a `main`. Si el pull
+  request se fusionó antes del día de la página, ese día hace falta un deploy.
+  Comprueba con `curl` que la URL responde 200. Si no, crea un commit vacío en
+  `main` por la API de GitHub (`gh api .../git/commits` con el mismo árbol y
+  luego `PATCH .../git/refs/heads/main`), sin tocar la copia local. Si sigue
+  sin responder, pide a Daniel que lance el deploy en Netlify (Deploys >
+  Trigger deploy).
 - **Datos sin verificar.** No publiques un JSON cuyo valor, unidad o nota no
   coincida con el PNG y el catálogo. Compara antes del pull request.
 

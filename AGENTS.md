@@ -12,6 +12,10 @@ check is not a defect.
 Skills under `.agents/skills/` define workflow. They do not replace this
 philosophy.
 
+The live copies in `~/.claude` and `~/.codex` do not update themselves. After
+a pull request merges into `main`, pull `main` and run the `skills-sync`
+skill. A merge is not finished until the live copies match the repo.
+
 ## Working approach
 
 This is a research pipeline, not a software product. Write code for the

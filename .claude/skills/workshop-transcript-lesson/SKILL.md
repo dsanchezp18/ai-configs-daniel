@@ -104,10 +104,10 @@ Useful flags:
   path) or the `en` default (local-file path).
 - `--no-whisper` — fail instead of transcribing locally when no YouTube captions exist.
   Rejected outright for a local file, since local input has no other transcript source.
-- `--whisper-model/--whisper-device/--whisper-compute-type/--whisper-python` — same meaning as
-  in the `youtube-transcript-pdf` skill. The default Whisper interpreter path is shared with
-  that skill (`~/.local/share/youtube-transcript-pdf/whisper-venv/bin/python`) — no separate
-  environment to set up.
+- `--whisper-model/--whisper-device/--whisper-compute-type/--whisper-python` — the Whisper
+  model, device, compute type, and the Python interpreter that has `faster-whisper` installed.
+  The default interpreter is `~/.local/share/youtube-transcript-pdf/whisper-venv/bin/python`.
+  If that path does not exist on this machine, pass `--whisper-python`.
 - `--download-video` — YouTube input only. Also downloads the full video file with `yt-dlp`
   into `workshop-lessons/<video_id>/video.<ext>`. Off by default; the transcript/lesson
   workflow doesn't need it. Use it when the user wants a local copy of the source video, or
@@ -299,5 +299,5 @@ Do not report this skill as done until:
 
 This skill does not diarize. A panel, interview, or Q&A-heavy workshop will come back as one
 undifferentiated transcript stream — still usable for writing a lesson, but don't expect
-per-speaker attribution. Use the `youtube-transcript-pdf` skill instead if speaker-labeled
-transcript output is what's actually needed.
+per-speaker attribution. If speaker labels are needed, say so to the user: no skill in this
+repository produces them.
