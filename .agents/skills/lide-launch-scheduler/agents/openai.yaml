@@ -1,0 +1,11 @@
+interface:
+  display_name: "Programar el lanzamiento de una visualización"
+  short_description: "Crea las cuatro tareas del día de lanzamiento"
+  default_prompt: "Usa $lide-launch-scheduler para programar el lanzamiento de la visualización de esta carpeta."
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

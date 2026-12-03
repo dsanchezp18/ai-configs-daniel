@@ -12,6 +12,11 @@ elquantificador.org: los archivos de `content/medios/` en el repo
 
 Responde en español, con tuteo y sin rayas largas (em dashes).
 
+Una tarea en la nube ("Monitoreo diario de menciones de El Quantificador")
+revisa los últimos 14 días cada mañana a las 9:00 y solo reporta. Usa esta
+skill para revisar un periodo completo y para registrar en el sitio lo que
+ese reporte encontró.
+
 ## 1. Periodo
 
 - Si Daniel no da fechas, empieza el día después de la ficha más reciente de
