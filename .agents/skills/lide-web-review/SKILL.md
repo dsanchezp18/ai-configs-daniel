@@ -1,94 +1,118 @@
 ---
 name: lide-web-review
-description: Review and verify live content on elquantificador.blog and laboratoriolide.org. Use when the user asks whether an El Quantificador or LIDE article, visualization, announcement, page, program, person, link, or other website content exists, has been published, is current, is internally consistent, or needs cross-checking against a tracker, Drive file, social post, or prior claim. Also use for website audits, publication-status checks, broken-link/content checks, and comparisons between planned/internal content and what is actually live.
+description: Revisar y verificar el contenido en línea de elquantificador.org y laboratoriolide.org. Usar cuando pregunten si un artículo, visualización, anuncio, página, programa, persona o enlace de El Quantificador o LIDE existe, ya está publicado, está al día o coincide con un registro interno, un archivo de Drive o un post. También para confirmar que una página responde antes de publicar en redes, para auditar un sitio o una sección, y para comparar lo planificado con lo que está en línea.
 ---
 
-# LIDE Web Review
+# Revisión de los sitios de LIDE
 
-Treat the live websites as authoritative for what is actually published online:
+Los sitios en línea mandan sobre lo que está publicado:
 
-- El Quantificador: `https://elquantificador.blog`
-- Laboratorio LIDE: `https://laboratoriolide.org`
+- El Quantificador: `https://elquantificador.org` (el dominio anterior,
+  `elquantificador.blog`, redirige aquí).
+- LIDE: `https://laboratoriolide.org`.
 
-Use internal trackers, Google Drive, social media, and search-engine indexes only as supporting evidence unless the user explicitly defines another source of truth.
+Los registros internos, Drive, las redes y los buscadores son solo apoyo,
+salvo que el usuario diga otra cosa.
 
-## Core workflow
+Responde en español, con tuteo y sin rayas largas (em dashes).
 
-1. Identify which site and content set the request concerns.
-2. Browse the live site directly before relying on search-engine snippets or third-party mirrors.
-3. Use site-restricted web search to discover candidate pages when the exact URL is unknown.
-4. Open the relevant live pages and verify the requested facts from page content, metadata, dates, authors, titles, links, or navigation.
-5. When checking completeness, build the expected set from the user's source of truth, such as a winner list or Drive tracker, then match every expected item against the live site one by one.
-6. Report exact matches, missing items, ambiguous matches, and stale internal records separately.
+## Cómo trabajar
 
-## Publication-status rules
+1. Identifica el sitio y el contenido que pide el usuario.
+2. Abre el sitio directamente antes de fiarte de un buscador.
+3. Si no sabes la URL exacta, busca con `site:`, por ejemplo
+   `site:elquantificador.org <autor o tema>`. Después abre la página.
+4. Verifica cada dato en la página: título, autor, fecha, texto, enlaces o
+   navegación.
+5. Para revisar una lista completa, arma primero la lista esperada desde la
+   fuente que dé el usuario (una lista de ganadores, un registro de Drive).
+   Después busca cada elemento uno por uno.
+6. Reporta por separado lo que coincide, lo que falta, lo dudoso y los
+   registros internos desactualizados.
 
-- Consider an item **published** when a corresponding live page exists on the relevant site and the page contains enough matching information to identify the item confidently.
-- Match using more than one signal when possible: title/topic, author, date, unique wording, chart subject, or slug.
-- Do not conclude that an item is unpublished merely because Google/Bing does not return it.
-- Do not use an internal `Publicado`/`En progreso` field as evidence of live publication unless the user explicitly asks only about tracker status.
-- If the site is reachable but search results are incomplete, inspect relevant index, archive, category, author, or recent-post pages directly.
-- If a page has moved or redirects, treat the current canonical live page as the publication.
-- If the website contradicts an internal tracker, state that the tracker is stale rather than downgrading the live publication.
+## Cuándo algo está publicado
 
-## Review modes
+- Está publicado si existe una página en el sitio que lo identifica con
+  seguridad. Usa más de una señal: título o tema, autor, fecha, texto único,
+  gráfico o slug.
+- Que Google o Bing no lo muestren no prueba que no esté publicado.
+- Un campo `Publicado` o `En progreso` de un registro interno no prueba nada
+  sobre el sitio, salvo que el usuario pregunte solo por el registro.
+- Si el buscador no lo muestra, revisa las páginas de índice, archivo,
+  categoría, autor o recientes.
+- Si una página redirige, la página publicada es la de destino.
+- Si el sitio y el registro interno no coinciden, el registro está
+  desactualizado. No rebajes la publicación en línea.
 
-### Verify one item
+## Modos
 
-Confirm whether a specific article, visualization, announcement, person, program, or page is live. Return the canonical page title, publication/update date when available, and direct link.
+### Antes de publicar en redes
 
-### Verify a complete set
+`lide-social-media` usa este modo antes de publicar un post que enlaza al
+sitio. Una vista previa rota de LinkedIn o Facebook queda en caché.
 
-For lists such as Ecuador Quantificado winners:
+1. Comprueba que la URL responde 200, con
+   `curl -s -o NUL -w "%{http_code}" -L <url>`.
+2. Comprueba que la página muestra el título y la imagen esperados. Si la
+   página tiene gráficos interactivos, comprueba que se dibujan.
+3. Si no responde 200, reintenta cada 2 minutos hasta 30 minutos. Si sigue
+   sin responder, di que no se debe publicar todavía y por qué.
 
-1. Obtain the full expected list from the user or connected internal source.
-2. Search the live site for every item individually.
-3. Do not stop after finding a sample.
-4. Return a compact reconciliation table with expected item, live status, matching page, and any discrepancy.
-5. State the final count explicitly, for example `8/8 published`.
+### Verificar un elemento
 
-### Audit content quality
+Confirma si un artículo, visualización, anuncio, persona, programa o página
+está en línea. Da el título de la página, la fecha de publicación o
+actualización si aparece, y el enlace directo.
 
-When asked to review a site or section, check only dimensions relevant to the request, such as:
+### Verificar una lista completa
 
-- broken or incorrect links
-- missing pages or publication gaps
-- title/author/date inconsistencies
-- outdated program or eligibility wording
-- navigation or discoverability problems
-- duplicated or contradictory content
-- obvious copy/grammar problems
-- stale contact information or calls to action
+Por ejemplo, los ganadores de Ecuador Quantificado:
 
-Separate factual defects from editorial suggestions.
+1. Toma la lista completa del usuario o de la fuente interna.
+2. Busca cada elemento en el sitio, uno por uno. No te detengas en una
+   muestra.
+3. Entrega una tabla con el elemento esperado, su estado, la página que
+   coincide y cualquier diferencia.
+4. Di el total, por ejemplo `8/8 publicados`.
 
-### Reconcile with internal sources
+### Auditar el contenido
 
-When the user asks to compare the websites against Google Drive, Sheets, Notion, or another connected source:
+Revisa solo lo que pida el usuario, por ejemplo:
 
-- Read the connected source first to establish the expected records.
-- Verify each record against the live website.
-- Prefer the live website for the question "has this been published?"
-- Prefer the internal source for workflow-only fields such as replication status, assigned owner, or pending approval.
-- Never silently overwrite one source's meaning with another's.
+- enlaces rotos o equivocados;
+- páginas que faltan;
+- títulos, autores o fechas que no coinciden;
+- textos de programas o requisitos desactualizados;
+- problemas de navegación;
+- contenido repetido o contradictorio;
+- errores de ortografía evidentes;
+- datos de contacto o llamados a la acción viejos.
 
-## Web-search discipline
+Separa los errores de hecho de las sugerencias editoriales.
 
-Prefer queries scoped to the owned domains, for example:
+### Comparar con fuentes internas
 
-- `site:elquantificador.blog <author or topic>`
-- `site:laboratoriolide.org <program or phrase>`
+Cuando el usuario pida comparar con Drive, Sheets, Notion u otra fuente:
 
-Then open the actual result page. Search snippets are discovery aids, not final evidence.
+- Lee primero la fuente interna para armar la lista esperada.
+- Verifica cada registro en el sitio.
+- Para "¿está publicado?", manda el sitio.
+- Para campos de trabajo interno (estado de réplica, responsable,
+  aprobación pendiente), manda la fuente interna.
+- No cambies el significado de una fuente para que coincida con la otra.
 
-If the user asks for the latest state, browse fresh in the current turn. Do not rely on remembered publication status.
+## Reporte
 
-## Output
+Empieza con la conclusión. Para varios elementos, usa una sola tabla. Enlaza
+las páginas que prueban cada estado. Menciona las diferencias con la fuente
+interna solo si importan para la decisión del usuario.
 
-Default to a short answer with the conclusion first. For multi-item checks, use one compact table. Cite the live pages that establish publication or content status. Mention internal-source discrepancies only when they matter to the user's decision.
+Usa estos estados:
 
-Be precise about uncertainty:
+- `Publicado`: verificado en el sitio.
+- `No encontrado`: no apareció al revisar el sitio y buscar con `site:`. No
+  quiere decir que no exista.
+- `Registro desactualizado`: el sitio y el registro interno no coinciden.
 
-- `Published` means verified on the live site.
-- `Not found` means not found after direct site inspection and site-restricted search, not automatically unpublished.
-- `Tracker stale` means the live site and internal workflow record disagree.
+Si el usuario pide el estado actual, revisa el sitio en ese momento. No uses
+lo que recuerdes de antes.

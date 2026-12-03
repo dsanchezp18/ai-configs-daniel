@@ -54,7 +54,7 @@ when you create it.
 | Official statistics | `economic-statistics-insights`, `statcan-data-update`, `rtra-sas-queries`, `canada-data-search`, `ecuador-data-search` |
 | Baker Tilly Ecuador | `bte-translations-eng`, `sri-reportes` |
 | Documents and slides | `pdf-reading`, `slides-from-text`, `workshop-transcript-lesson` |
-| Repository upkeep | `skills-sync`, `organize-folders` |
+| Repository upkeep | `skills-sync`, `organize-folders`, `vet-mcp` |
 
 `r-coder`, `r-reviewer`, and `r-build-and-review` are Claude agents under
 `.claude/agents/` and Codex skills under `.agents/skills/`.
@@ -75,7 +75,7 @@ caveats nobody asked for.
 LIDE social media has two steps. `lide-social-package` writes the texts,
 makes the artwork and saves both to one folder. `lide-social-media` publishes
 from that folder, gives likes and reposts, and corrects posts.
-`lide-web-review` checks what is live on elquantificador.blog and
+`lide-web-review` checks what is live on elquantificador.org and
 laboratoriolide.org. `lide-media-monitoring` finds and checks media mentions
 and records them in the site's En los medios section.
 
@@ -85,6 +85,9 @@ Before changing code, read the applicable canonical standard and the relevant
 role-specific workflow. Keep project-specific assumptions in the project
 repository, not here. When changing a role that exists in both Claude and
 Codex formats, make the matching substantive change in both locations.
+
+After a pull request merges into `main`, pull `main` and run `skills-sync`.
+The live folders in `~/.claude` and `~/.codex` only change when it runs.
 
 For R work, the repository includes configuration for `lintr` and `styler`.
 Use the review checklist in the R standard and run `git diff --check` before

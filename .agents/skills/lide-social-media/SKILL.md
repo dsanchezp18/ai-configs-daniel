@@ -78,6 +78,22 @@ página ya está en línea (con `lide-web-review`, o viendo que la URL responde
 Patrón de los posts anteriores. Si hay duda, abre un post viejo y mira quién
 reaccionó y quién compartió.
 
+Primero encuentra cada post publicado y guarda su enlace:
+
+- LinkedIn: https://www.linkedin.com/company/65035345/admin/page-posts/published/ .
+  El identificador está en el atributo `data-urn` (`urn:li:activity:...`,
+  `urn:li:share:...` o `urn:li:ugcPost:...`). El enlace es
+  `https://www.linkedin.com/feed/update/<urn>/`.
+- X: https://x.com/ElQuantificador , con @ElQuantificador como cuenta activa.
+  Guarda la URL `/status/<id>`.
+- Facebook: publicaciones de la Página en Meta Business Suite,
+  https://business.facebook.com/latest/posts/published_posts?asset_id=101766768141723 .
+- Instagram: https://www.instagram.com/elquantificador/ . Guarda la URL
+  `/p/<código>/`.
+
+Si un post no salió (sigue programado, falló o no aparece), no lo publiques
+ni lo adelantes: omite esa red y dilo en el reporte.
+
 | Red | Like y repost (o compartir) | Solo like |
 |---|---|---|
 | LinkedIn | LIDE Community Management, página LIDE, New Dimensions | Bridges to the Future |
@@ -85,7 +101,12 @@ reaccionó y quién compartió.
 | Instagram | newdimensions_ec | laboratoriolide (si es colaborador, además acepta la colaboración) |
 | X | @LaboratorioLIDE, @newdimension_ec | |
 
-- En X usa "Repost", nunca "Quote".
+- Repost sin comentario. Nunca agregues texto propio.
+- En X usa "Repost", nunca "Quote". Confirma que el botón quedó en
+  "Reposted".
+- En Facebook, confirma el destino del compartido y espera el aviso "Your
+  Post is successfully shared". Cerrar el diálogo no basta.
+- Threads no se amplifica.
 - En un hilo de X, da like y repost al primer post. A los demás posts del
   hilo (artículo, promoción) solo dales like.
 - En X, cambia de cuenta con el menú de la cuenta abajo a la izquierda. Si
@@ -99,10 +120,21 @@ reaccionó y quién compartió.
 
 ## 5. Navegador (Claude in Chrome)
 
-- Puede haber varios Chrome conectados, y cuál tiene las sesiones de X, Meta,
-  LinkedIn e Instagram cambia. Revisa cuál tiene las sesiones iniciadas. Si
-  hay duda, pregunta cuál usar. No elijas solo. No hay forma de mandar un aviso de verificación al
-  navegador.
+- Desde el 3 de diciembre de 2026, todas las redes están en un solo Chrome,
+  con deviceId `118863c6-5c2d-4a27-8ab7-a287c429e4a9`. El Chrome
+  `4f3951ea-...` ya no se usa. Guíate por el deviceId, no por el nombre, y
+  elígelo con `select_browser`. Si ese Chrome no está conectado o una red no
+  tiene la sesión esperada, no uses otro navegador: omite esa red y avísalo.
+  No hay forma de mandar un aviso de verificación al navegador.
+- Carga las herramientas de Claude in Chrome con una sola llamada a
+  ToolSearch: `list_connected_browsers`, `select_browser`, `tabs_context_mcp`,
+  `tabs_create_mcp`, `tabs_close_mcp`, `navigate`, `computer`, `read_page`,
+  `find`, `form_input`, `get_page_text`, `javascript_tool` y `file_upload`.
+- Empieza con `tabs_context_mcp` (createIfEmpty) y trabaja en pestañas
+  nuevas. Si la extensión se desconecta, llama otra vez a `tabs_context_mcp`
+  y reintenta una vez.
+- Antes de cada acción, confirma la cuenta activa (nombre y URL). Haz una
+  acción por vez y comprueba que el estado cambió antes de cambiar de cuenta.
 - No hagas clic en "Add photo" o "Add a document" sin antes cambiar el
   comportamiento del campo de archivo. Si no, se abre el selector de archivos
   del sistema y la pestaña se congela. Ejecuta esto en la página:
@@ -150,9 +182,24 @@ El repo `adminlide/quantificador` guarda datos que dependen de los posts:
   `participation_social_posts` tiene los enlaces a las publicaciones oficiales
   que los participantes deben compartir. Cuando publiques una edición nueva,
   actualiza esos enlaces con una PR.
-- Visualizaciones: el catálogo de `graficos-el-quantificador` necesita el
-  enlace real del post de LinkedIn (`LinkedIn Link`) antes de marcar un
-  gráfico como `published`.
+- Visualizaciones: cuando sale el post de LinkedIn, su enlace va en dos
+  lugares.
+  1. Catálogo de `graficos-el-quantificador`: en la fila del gráfico, pon
+     `LinkedIn Link` y cambia `Status` a `published`. No toques otras filas.
+     Corre `python scripts/validate_chart_catalog.py --base-ref origin/main`.
+  2. Página de la visualización en `quantificador`: agrega `link: '<enlace>'`
+     en el front matter, después de `images:` y antes de `github:`, y al final
+     del cuerpo la línea `[Ver publicación original en LinkedIn](<enlace>)`.
+     No corras `sync_visualizaciones.py` para esto.
+
+  Antes, comprueba que el enlace es público: `https://www.linkedin.com/embed/feed/update/<urn>`
+  debe responder 200. Si no, prueba las otras formas del URN con el mismo id
+  y usa la que responda.
+
+Las copias locales de los dos repos pueden tener trabajo sin commitear de
+Daniel. No hagas `switch`, `stash`, `reset` ni `checkout` en ellas: trabaja en
+un worktree temporal desde `origin/main`. En `quantificador`, haz fetch y push
+con `git -c credential.helper=manager -c credential.username=dsanchezp18`.
 
 Sigue el `AGENTS.md` de cada repo para cualquier cambio. Para confirmar que
 una página o visualización ya está en línea, usa `lide-web-review`.
@@ -170,3 +217,25 @@ está en `references/social-media-runbook.md`.
 Una línea por red y cuenta: qué quedó publicado y su enlace, qué likes y
 reposts se hicieron, quién tiene que aceptar algo (la colaboración de
 Instagram, si la hubo) y qué no se pudo hacer y por qué.
+
+## 10. Lanzamiento programado
+
+Una visualización se lanza en cuatro tareas programadas el mismo día. Las
+horas son de Daniel (hora Central; las 7:00 son las 8:00 en Quito):
+
+| Hora | Tarea | Dónde están las reglas |
+|---|---|---|
+| 5:30 | Merge del PR del gráfico y del PR del sitio, y deploy para que la página esté en línea | `quantificador-viz-publishing` |
+| 7:00 | Publicar desde el paquete en LinkedIn, Facebook, Instagram, X y Threads | Secciones 2, 3 y 5 |
+| 8:00 | Likes y reposts (y Bluesky, si Daniel lo pidió) | Secciones 4 y 5 |
+| 9:00 | Enlace de LinkedIn en el catálogo y en la página | Sección 7 |
+
+Cada tarea lee `enlaces.json` de la carpeta del paquete, que deja la de las
+7:00.
+
+El prompt de cada tarea debe ser corto. Lleva solo lo que cambia en cada
+lanzamiento: la fecha y la hora, qué tiene permiso de hacer y qué no, la
+carpeta del paquete, los números de PR, la URL de la página y la fila del
+catálogo. Para todo lo demás, el prompt dice qué sección de esta skill seguir.
+No copies las reglas de la skill en el prompt: si la skill cambia, el prompt
+queda desactualizado.

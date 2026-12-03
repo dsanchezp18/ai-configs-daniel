@@ -18,6 +18,10 @@ substantially improves an LLM's ability to catch planted methodological and codi
 
 ---
 
+This skill checks results against code. For a referee-style review of the
+manuscript alone, use `review-paper`. For a code review with no paper, use
+`research-code-review`.
+
 ## Core evaluation prompt
 
 For each main result in the paper, ask two questions:

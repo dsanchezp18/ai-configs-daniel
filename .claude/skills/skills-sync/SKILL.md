@@ -1,6 +1,6 @@
 ---
 name: skills-sync
-description: Compare and sync the ai-configs-daniel repo with the live Claude and Codex folders (skills, agents, rules). Shows which side is newer before copying. Use when the user says "sync skills", "sync the configs", or after any change to a skill, agent or rule.
+description: Compare and sync the ai-configs-daniel repo with the live Claude and Codex folders (skills, agents, rules). Shows which side is newer before copying. Use when the user says "sync skills", "sync the configs", after every pull request merged into main, or after any change to a skill, agent or rule.
 argument-hint: "[--check to compare only]"
 allowed-tools: ["Bash", "Read"]
 ---
@@ -20,6 +20,7 @@ The repo `C:\Users\Daniel\Documents\GitHub\ai-configs-daniel` is the source of t
 
 ## Steps
 
+0. If a pull request was just merged, `git switch main` and `git pull --ff-only origin main` first.
 1. Compare each pair:
    `diff -rq --strip-trailing-cr -x __pycache__ <repo folder> <live folder>`
 2. For each file that differs or exists on one side only, check which side is newer (modification time and content). Show the user the list with the newer side marked.

@@ -1,6 +1,6 @@
 interface:
-  display_name: LIDE Web Review
-  short_description: Verify and audit live El Quantificador and LIDE website content.
+  display_name: "Revisión de los sitios de LIDE"
+  short_description: "Verifica y revisa el contenido en línea de El Quantificador y LIDE"
   icon_small: assets/icon.svg
   icon_large: assets/icon.svg
 policy:
