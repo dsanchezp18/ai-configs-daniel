@@ -66,7 +66,11 @@ State material uncertainties and limits of the review. Do not claim that code
 is correct or reproducible solely because it runs, or that a defect exists
 solely because a check is absent. Keep research choices with the researcher
 when the intended choice cannot be established from the available evidence.
-Give the report in chat unless the user asks for a file.
+Give the findings in the chat. When there is at least one finding, also save
+them to `quality_reports/[pipeline_name]_research_review.md`, named after the
+pipeline or folder reviewed. With no findings, say so in the chat and save
+nothing. The report is a working file: delete it once the fixes are applied,
+or once the user decides not to apply them.
 
 This review draws on the World Bank's research code-review skill and DIME
 peer-review guidance, adapted to this project's research-code philosophy.
