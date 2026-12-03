@@ -1,0 +1,11 @@
+interface:
+  display_name: "Monitoreo de medios de LIDE y El Quantificador"
+  short_description: "Busca, verifica y registra menciones en medios"
+  default_prompt: "Usa $lide-media-monitoring para buscar las menciones de El Quantificador desde la última ficha de En los medios."
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

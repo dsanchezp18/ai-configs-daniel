@@ -50,7 +50,7 @@ when you create it.
 | Review code | `r-reviewer`, `python-review`, `stata-do-review`, `research-code-review`, `simplifier` |
 | Check research | `replication-check`, `review-paper` |
 | Write and edit text | `daniel-voice`, `humanize`, `proofread`, `documentation-writer` |
-| El Quantificador and LIDE | `el-quanti-voice`, `nota-de-prensa-eq`, `quantificador-chart-production`, `quantificador-viz-publishing`, `quantificador-repo-standard`, `lide-social-package`, `lide-social-media`, `lide-web-review` |
+| El Quantificador and LIDE | `el-quanti-voice`, `nota-de-prensa-eq`, `quantificador-chart-production`, `quantificador-viz-publishing`, `quantificador-repo-standard`, `lide-social-package`, `lide-social-media`, `lide-web-review`, `lide-media-monitoring` |
 | Official statistics | `economic-statistics-insights`, `statcan-data-update`, `rtra-sas-queries`, `canada-data-search`, `ecuador-data-search` |
 | Baker Tilly Ecuador | `bte-translations-eng`, `sri-reportes` |
 | Documents and slides | `pdf-reading`, `slides-from-text`, `workshop-transcript-lesson` |
@@ -76,7 +76,8 @@ LIDE social media has two steps. `lide-social-package` writes the texts,
 makes the artwork and saves both to one folder. `lide-social-media` publishes
 from that folder, gives likes and reposts, and corrects posts.
 `lide-web-review` checks what is live on elquantificador.blog and
-laboratoriolide.org.
+laboratoriolide.org. `lide-media-monitoring` finds and checks media mentions
+and records them in the site's En los medios section.
 
 ## Working conventions
 
