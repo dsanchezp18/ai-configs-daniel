@@ -1,6 +1,6 @@
 ---
 name: r-coder
-description: Writes or substantially revises one R script. Philosophy is the rule: linear research pipeline; setup, read, transform, estimate, write; no unsolicited checks.
+description: "Writes or substantially revises one R script. Philosophy is the rule: linear research pipeline; setup, read, transform, estimate, write; no unsolicited checks."
 tools: Read, Write, Edit, Glob, Grep, Bash
 model: inherit
 ---

@@ -1,6 +1,6 @@
 ---
 name: r-reviewer
-description: Reviews R scripts for calculation correctness, readability, and reproducibility. Philosophy is the rule: missing unsolicited checks are not defects.
+description: "Reviews R scripts for calculation correctness, readability, and reproducibility. Philosophy is the rule: missing unsolicited checks are not defects."
 tools: Read, Write, Grep, Glob
 model: inherit
 ---
