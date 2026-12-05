@@ -24,7 +24,8 @@ Sigue este flujo, adaptándolo a los insumos disponibles:
 2. **Inspeccionar el repositorio.** Desde la raíz, lee `AGENTS.md`,
    `HOUSE_STYLE.md`, `scripts/utils.R`, `scripts/packages.R`, las plantillas y
    los scripts o fichas de fuente más cercanos. Revisa también el catálogo y
-   los gráficos relacionados para conservar nombres, colores y convenciones.
+   los gráficos relacionados para conservar nombres y convenciones. Los
+   colores salen de la paleta común de `HOUSE_STYLE.md`.
 3. **Resolver la procedencia de los datos.** Ubica el insumo crudo en
    `data/raw/[fuente]/` o registra con precisión por qué el usuario entregó un
    archivo externo. Lee la ficha correspondiente en `data/sources/`. Verifica
@@ -165,9 +166,15 @@ ejemplos particulares. Como mínimo, verifica:
 - anchos de wrap de casa, equivalentes a 38 para título, 60 para subtítulo y
   83 para caption;
 - logo de El Quantificador sin deformación ni colisión con el caption.
+- colores de la paleta común con el sitio (`HOUSE_PRIMARY`,
+  `HOUSE_CATEGORICAL`, `HOUSE_SEQUENTIAL`, `HOUSE_DIVERGING`, `HOUSE_CONTEXT`
+  y `HOUSE_FIXED_COLORS` de `scripts/utils.R`; reglas en la sección Colors de
+  `HOUSE_STYLE.md`): una serie va en `HOUSE_PRIMARY`, las clases ordenadas en
+  la escala secuencial, Hombre en `#146C94` y Mujer en `#D95F02`. No copies la
+  paleta de un gráfico antiguo que no la use.
 
 No cambies tipografías, márgenes, anchos de wrap, orientación, tamaño del
-canvas, paleta de una serie o posición/tamaño del logo para resolver una
+canvas, paleta o posición/tamaño del logo para resolver una
 incomodidad local sin autorización. Si una excepción es indispensable, explica
 el motivo y pide decisión del usuario antes de consolidarla.
 

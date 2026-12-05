@@ -90,8 +90,13 @@ orden de trabajo y las trampas ya conocidas.
    `source_script` y `data`, a partir de un script R en `scripts/` que lea los
    `data/processed/*.rds` del repo de gráficos. Imita
    `scripts/export_observable_56_57.R`: la raíz del repo de gráficos entra como
-   primer argumento. Toma los colores del PNG publicado y verifica que valores,
-   unidades, etiquetas y notas coincidan con el PNG y el catálogo. Tipos
+   primer argumento. No copies los colores del PNG publicado: el gráfico usa el
+   tema común (`documentation/design-system.md` del sitio). Deja el JSON sin
+   colores salvo que una regla del tema los pida (Hombre `#146C94`, Mujer
+   `#D95F02`, Ecuador `#146C94`, clases ordenadas, antes y después) y corre
+   `python scripts/apply_chart_theme.py`, que no debe listar tu archivo.
+   Verifica que valores, unidades, etiquetas y notas coincidan con el PNG y el
+   catálogo. Tipos
    disponibles en `static/js/observable/observable-viz.js`: `bar` (con
    `callout`), `horizontal-bar` (`hide_legend`, `x_decimals`), `line`,
    `line-events` (`bands`, `reference_y`, `point_label`), `province-map` y `map`
