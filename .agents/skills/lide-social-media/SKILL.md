@@ -23,7 +23,7 @@ Archivos de apoyo:
 
 | Red | Cuenta que publica | Otras cuentas del ecosistema |
 |---|---|---|
-| Instagram | elquantificador | laboratoriolide, newdimensions_ec. Están en el mismo inicio de sesión. Cambia con Más > Switch accounts. |
+| Instagram | elquantificador | laboratoriolide, newdimensions_ec. Solo se puede cambiar a ellas si su sesión quedó guardada en el Chrome (ver sección 4, Instagram). |
 | Facebook | Página El Quantificador (id 101766768141723) | CM Lide (perfil que administra las páginas), página LIDE ("Laboratorio de Investigación para el Desarrollo del Ecuador"), New Dimensions, Bridges to the Future |
 | LinkedIn | Página El Quantificador (company 65035345) | LIDE Community Management (perfil), Ecuadorian Development Research Lab (LIDE) (página), New Dimensions, Bridges to the Future |
 | X | @ElQuantificador | @LaboratorioLIDE, @newdimension_ec. Se cambia con "Cambiar cuentas". |
@@ -130,6 +130,35 @@ ni lo adelantes: omite esa red y dilo en el reporte.
 - Si el like ya está activo ("Unlike", "Remove Like"), no vuelvas a pulsarlo.
 - En Instagram, la cuenta autora a veces no retiene su propio like. Si el
   botón vuelve a "Like", no lo cuentes como hecho.
+
+### Instagram y X: revisa las cuentas antes de empezar
+
+El 4 de diciembre de 2026 la tarea de amplificación no hizo nada en
+Instagram ni en X y solo lo dijo al final del reporte. Daniel tuvo que dar
+los likes y reposts a mano. Para que no vuelva a pasar:
+
+1. Empieza por Instagram y X, antes que LinkedIn y Facebook.
+2. Instagram: en https://www.instagram.com/ pulsa Más > Switch accounts (o
+   "Switch" junto a elquantificador). Si aparece una lista con
+   newdimensions_ec y laboratoriolide, cambia con un clic. Si aparece un
+   formulario de inicio de sesión ("Phone number, username or email
+   address", "Password"), esa cuenta no está guardada: cierra el formulario
+   con Escape y no escribas nada.
+3. X: abre el menú de la cuenta abajo a la izquierda y mira si están
+   @LaboratorioLIDE y @newdimension_ec. No inicies sesión.
+4. Si falta alguna cuenta en Instagram o en X, avisa a Daniel en ese
+   momento con PushNotification (cárgala con ToolSearch), sin esperar al
+   final. El aviso dice la red, el enlace del post y lo que falta, por
+   ejemplo: "Instagram: falta like y repost de newdimensions_ec y like de
+   laboratoriolide en https://www.instagram.com/p/.../". Daniel lo hace desde
+   el teléfono. Si PushNotification no está disponible, pon ese pendiente en
+   la primera línea del reporte.
+5. Sigue con LinkedIn y Facebook. En el reporte, pon los pendientes de
+   Daniel arriba, antes de lo que sí quedó hecho, y no cuentes la red como
+   amplificada.
+6. La solución de fondo es que Daniel inicie sesión una vez con
+   laboratoriolide y newdimensions_ec en ese Chrome, con "Save login info"
+   marcado. Recuérdaselo en el reporte mientras falten.
 - Al terminar, deja otra vez a El Quantificador como identidad activa en cada
   red.
 
