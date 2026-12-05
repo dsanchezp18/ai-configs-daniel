@@ -136,7 +136,7 @@ Facebook no puede interactuar directamente con el hilo de X. El agente debe trab
 
 1. Abrir la URL canónica del Reel o post de `@elquantificador`.
 2. Confirmar autor y contenido antes de interactuar.
-3. Para cambiar de identidad, abrir el selector del nombre de usuario en el perfil y elegir `@laboratoriolide` o `@newdimensions_ec`.
+3. Para cambiar de identidad, usar Más > Switch accounts y elegir `@laboratoriolide` o `@newdimensions_ec` de la lista. Si en lugar de la lista aparece un formulario de inicio de sesión, la cuenta no está guardada en ese Chrome: cerrar el formulario sin escribir nada y avisar a Daniel en ese momento, como dice la sección 4 de `SKILL.md` (Instagram y X: revisa las cuentas antes de empezar).
 4. Aplicar Like solo cuando no esté activo. `Unlike` confirma el Like activo.
 5. Aplicar Repost solo cuando esté autorizado y verificar que el control muestre `Reposted` o que exista evidencia equivalente en la cuenta activa.
 6. La cuenta autora puede no retener un Like propio. Si el control vuelve a mostrar `Like`, no registrarlo como completado.

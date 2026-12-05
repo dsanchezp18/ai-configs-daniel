@@ -90,8 +90,9 @@ Datos y permiso de cada tarea:
   Bluesky.
 - **8:00, Bluesky y amplificación.** La frase con que empieza el post.
   Permiso: un post en Bluesky si el paquete lo trae, y likes, reposts y
-  compartidos con las cuentas de la sección 4. Nada de "Quote", comentarios
-  ni borrados.
+  compartidos con las cuentas de la sección 4, y un aviso a Daniel con
+  PushNotification si en Instagram o X falta alguna cuenta. El prompt pide
+  empezar por Instagram y X. Nada de "Quote", comentarios ni borrados.
 - **9:00, enlace de LinkedIn.** Los Chart ID, la ruta del archivo de la
   página y los nombres de las ramas (`catalogo-linkedin-<n>` y
   `linkedin-viz-<n>`). Permiso: un PR en cada repo, mergeado tras el CI. Sin
