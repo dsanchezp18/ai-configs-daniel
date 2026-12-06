@@ -139,7 +139,7 @@ Facebook no puede interactuar directamente con el hilo de X. El agente debe trab
 3. Para cambiar de identidad, usar Más > Switch accounts y elegir `@laboratoriolide` o `@newdimensions_ec` de la lista. Si en lugar de la lista aparece un formulario de inicio de sesión, la cuenta no está guardada en ese Chrome: cerrar el formulario sin escribir nada y avisar a Daniel en ese momento, como dice la sección 4 de `SKILL.md` (Instagram y X: revisa las cuentas antes de empezar).
 4. Aplicar Like solo cuando no esté activo. `Unlike` confirma el Like activo.
 5. Aplicar Repost solo cuando esté autorizado y verificar que el control muestre `Reposted` o que exista evidencia equivalente en la cuenta activa.
-6. La cuenta autora puede no retener un Like propio. Si el control vuelve a mostrar `Like`, no registrarlo como completado.
+6. Antes de cambiar de identidad, `@elquantificador` da Like y Repost a su propio post (pedido de Daniel del 6 de diciembre de 2026). La cuenta autora puede no retener un Like propio: recargar el post y, si el control volvió a `Like`, pulsar una vez más. Si sigue sin quedar, o si Instagram no ofrece Repost en el propio post, no registrarlo como completado y ponerlo en la primera línea del reporte. En un post de `@laboratoriolide`, `@elquantificador` también da Like y Repost.
 7. Si un Repost no cambia de estado tras una comprobación fresca de la interfaz, no insistir ni reportarlo como terminado. Registrar la acción como no completada y el motivo.
 
 ### Qué no hacer en Instagram
