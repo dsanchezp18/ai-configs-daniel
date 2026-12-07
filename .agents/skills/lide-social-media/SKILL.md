@@ -30,8 +30,8 @@ Archivos de apoyo:
 | Threads | @elquantificador (https://www.threads.com/@elquantificador) | No se amplifica |
 | Bluesky | elquantificador.bsky.social (https://bsky.app/profile/elquantificador.bsky.social) | No se amplifica |
 
-Threads y Bluesky van siempre que se publica en todas las redes (por ejemplo,
-cuando Daniel dice "ya sabes"). Omítelos solo si Daniel lo pide.
+X, Threads y Bluesky van en cada publicación. Omite una de ellas solo si
+Daniel lo dice o si es imposible publicar ahí, y explica por qué en el reporte.
 
 Meta business_id: 1285696443612615.
 
