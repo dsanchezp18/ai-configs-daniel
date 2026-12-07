@@ -58,7 +58,8 @@ Reglas por red:
 | Threads | Hasta 500 caracteres; mejor 200 a 400 | Opcional, enlace completo | 0 a 1 |
 | Bluesky | Hasta 300 caracteres, el enlace cuenta completo | Opcional | 0 a 2 |
 
-Threads y Bluesky van solo si Daniel los pide. Bluesky no se puede programar
+Threads y Bluesky van en todos los paquetes, salvo que Daniel diga lo
+contrario. Bluesky no se puede programar
 y cada imagen lleva texto alternativo. Escríbelo en `textos.md`, una línea
 por imagen. Cuenta los caracteres de Bluesky antes de entregar.
 

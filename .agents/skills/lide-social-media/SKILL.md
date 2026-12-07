@@ -30,7 +30,8 @@ Archivos de apoyo:
 | Threads | @elquantificador (https://www.threads.com/@elquantificador) | No se amplifica |
 | Bluesky | elquantificador.bsky.social (https://bsky.app/profile/elquantificador.bsky.social) | No se amplifica |
 
-Threads y Bluesky van solo si Daniel los pide o si el paquete trae su texto.
+Threads y Bluesky van siempre que se publica en todas las redes (por ejemplo,
+cuando Daniel dice "ya sabes"). Omítelos solo si Daniel lo pide.
 
 Meta business_id: 1285696443612615.
 
@@ -76,8 +77,14 @@ página ya está en línea (con `lide-web-review`, o viendo que la URL responde
 - Bluesky: no se puede programar. Se publica a mano o en la tarea de
   amplificación. En https://bsky.app/, confirma que el perfil activo es
   elquantificador.bsky.social. Antes de publicar, revisa el perfil: si hoy
-  ya hay un post con ese texto, no publiques otro. Abre "New post", usa el
-  parche de archivos de la sección 5 y sube hasta 4 imágenes en orden. Pon
+  ya hay un post con ese texto, no publiques otro. Abre "New post". El botón
+  "Add media to post" abre el selector del sistema aunque esté el parche de
+  archivos de la sección 5, así que no lo pulses. Crea tu propio
+  `<input type="file">` en la página, sube las imágenes ahí con
+  `file_upload` y pégalas en el campo de texto con un evento `paste` que
+  lleve los archivos en `clipboardData`. Revisa que cada imagen quede una
+  sola vez: a veces el pegado la agrega dos veces. Sube hasta 4 imágenes en
+  orden. Pon
   a cada imagen su texto alternativo de `textos.md` con el botón ALT. Pega
   el texto (máximo 300 caracteres; el contador no debe ponerse rojo) y
   publica una vez. La URL es
@@ -192,7 +199,10 @@ los likes y reposts a mano. Para que no vuelva a pasar:
 - En Meta, escribir un texto largo puede dar timeout pero igual termina.
   Revisa el texto con `innerText` del campo editable.
 - LinkedIn: adjunta el documento antes de escribir. Una vista previa de
-  enlace oculta la barra de archivos. Para reaccionar como otra cuenta, usa
+  enlace oculta la barra de archivos. Para una mención con @, escribe parte
+  del nombre, busca la opción con `find` y haz clic en su `ref`. Enter o un
+  clic por coordenadas dejan el nombre como texto normal. Revisa que la
+  mención quedó como enlace (`a.ql-mention`). Para reaccionar como otra cuenta, usa
   el botón "Open menu for switching identity" del post (búscalo por
   `data-urn`), elige la cuenta y pulsa Save.
 - Facebook: cambia de perfil con el avatar de arriba a la derecha > See all
