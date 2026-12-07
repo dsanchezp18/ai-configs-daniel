@@ -44,7 +44,9 @@ Publica solo desde la carpeta que dejó `lide-social-package`, en
   `--- fin ---`. Cópialo tal cual. No lo reescribas, no lo resumas y no
   agregues emojis, hashtags ni menciones. Solo puedes ajustar cómo se escribe
   la mención de LinkedIn en el autocompletado.
-- Las imágenes JPG numeradas en orden y el PDF del carrusel para LinkedIn.
+- Las imágenes JPG numeradas en orden, en versión vertical (`_v`,
+  1080 × 1350) y horizontal (`_h`, 1920 × 1080), y el PDF del carrusel para
+  LinkedIn.
 
 Si falta un archivo, detente en las redes que lo necesitan y avísalo. Si no
 hay paquete, pide a Daniel que lo prepare con `lide-social-package`.
@@ -56,6 +58,11 @@ página ya está en línea (con `lide-web-review`, o viendo que la URL responde
 ## 3. Publicar
 
 - Publica siempre desde El Quantificador, nunca desde LIDE.
+- Usa en cada red la versión de imagen que le toca: vertical (`_v`,
+  1080 × 1350) en Instagram, Threads y LinkedIn; horizontal (`_h`,
+  1920 × 1080) en Facebook, X y Bluesky. Si falta la horizontal, pídela a
+  `lide-social-package` antes de publicar en esas redes. No subas la
+  vertical a Facebook.
 - Instagram: laboratoriolide va como colaborador solo en los posts que
   Daniel indique. Si no lo dice, publica sin colaborador. Cuando va, entra
   después como laboratoriolide y acepta la invitación. Aparece como aviso
