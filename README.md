@@ -15,6 +15,8 @@ should not contain assumptions from a single analysis project.
   Stata, Python, and Julia. Its R section routes back to the R standard.
 - [`GIT_WORKFLOW.md`](GIT_WORKFLOW.md) documents the safe Git workflow for
   pulling, reviewing, committing, and publishing changes.
+- [`MCP Servers.md`](MCP%20Servers.md) lists the MCP servers in use, how each
+  one is set up, and which skills need it.
 
 ## Tool-specific guidance
 
@@ -48,7 +50,7 @@ when you create it.
 |---|---|
 | Write code | `r-coder`, `r-build-and-review`, `r-investigacion-clara`, `python-coder`, `stata-coder` |
 | Review code | `r-reviewer`, `python-review`, `stata-do-review`, `research-code-review`, `simplifier` |
-| Check research | `replication-check`, `review-paper` |
+| Check research | `replication-check`, `review-paper`, `citation-checker` |
 | Write and edit text | `daniel-voice`, `humanize`, `proofread`, `documentation-writer` |
 | El Quantificador and LIDE | `el-quanti-voice`, `nota-de-prensa-eq`, `quantificador-chart-production`, `quantificador-viz-publishing`, `quantificador-repo-standard`, `lide-social-package`, `lide-social-media`, `lide-launch-scheduler`, `lide-web-review`, `lide-media-monitoring` |
 | Official statistics | `economic-statistics-insights`, `statcan-data-update`, `rtra-sas-queries`, `canada-data-search`, `ecuador-data-search` |
@@ -58,6 +60,11 @@ when you create it.
 
 `r-coder`, `r-reviewer`, and `r-build-and-review` are Claude agents under
 `.claude/agents/` and Codex skills under `.agents/skills/`.
+
+`citation-checker` checks the citations of a manuscript: that each reference
+exists, and that the cited paper supports the sentence that cites it. It comes
+from [UVADS/skills-agents](https://github.com/UVADS/skills-agents/tree/main/skills/citation-checker)
+under the MIT licence. The licence file stays in its folder.
 
 `research-code-review` covers a whole pipeline: it traces inputs through
 cleaning, estimation, and outputs. `python-review`, `stata-do-review`, and
