@@ -118,10 +118,15 @@ ni lo adelantes: omite esa red y dilo en el reporte.
 
 | Red | Like y repost (o compartir) | Solo like |
 |---|---|---|
-| LinkedIn | LIDE Community Management, página LIDE, New Dimensions | Bridges to the Future |
-| Facebook | Página LIDE, New Dimensions, CM Lide ("Share now") | El Quantificador (su propio post), Bridges to the Future |
-| Instagram | newdimensions_ec | laboratoriolide (si es colaborador, además acepta la colaboración) |
-| X | @LaboratorioLIDE, @newdimension_ec | |
+| LinkedIn | El Quantificador (su propio post), LIDE Community Management, página LIDE, New Dimensions, Bridges to the Future | |
+| Facebook | Página LIDE, New Dimensions, CM Lide, Bridges to the Future ("Share now") | El Quantificador (su propio post) |
+| Instagram | elquantificador (su propio post), newdimensions_ec | laboratoriolide (si es colaborador, además acepta la colaboración) |
+| X | @ElQuantificador (su propio post), @LaboratorioLIDE, @newdimension_ec | |
+
+- El Quantificador da like y repost a su propio post en LinkedIn, X e
+  Instagram, y like en Facebook. Hazlo primero, con El Quantificador como
+  cuenta activa, antes de cambiar a las otras cuentas (pedido de Daniel del
+  7 de diciembre de 2026). Si ya tiene like, no lo quites.
 
 - Repost sin comentario. Nunca agregues texto propio.
 - En X usa "Repost", nunca "Quote". Confirma que el botón quedó en
@@ -135,8 +140,13 @@ ni lo adelantes: omite esa red y dilo en el reporte.
   una cuenta no aparece en ese menú, no inicies sesión: avisa a Daniel en
   el reporte final.
 - Si el like ya está activo ("Unlike", "Remove Like"), no vuelvas a pulsarlo.
-- En Instagram, la cuenta autora a veces no retiene su propio like. Si el
-  botón vuelve a "Like", no lo cuentes como hecho.
+- En Instagram, elquantificador da like y repost a su propio post (pedido
+  de Daniel del 6 de diciembre de 2026). Hazlo primero, con elquantificador
+  como cuenta activa, antes de cambiar a las otras cuentas. La cuenta autora
+  a veces no retiene su propio like: recarga el post y, si el botón volvió a
+  "Like", pulsa una vez más. Si sigue sin quedar, o si Instagram no ofrece
+  "Repost" en el propio post, no lo cuentes como hecho y ponlo en la primera
+  línea del reporte.
 
 ### Instagram y X: revisa las cuentas antes de empezar
 

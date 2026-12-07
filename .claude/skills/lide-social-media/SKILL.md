@@ -118,10 +118,15 @@ ni lo adelantes: omite esa red y dilo en el reporte.
 
 | Red | Like y repost (o compartir) | Solo like |
 |---|---|---|
-| LinkedIn | LIDE Community Management, página LIDE, New Dimensions | Bridges to the Future |
-| Facebook | Página LIDE, New Dimensions, CM Lide ("Share now") | El Quantificador (su propio post), Bridges to the Future |
+| LinkedIn | El Quantificador (su propio post), LIDE Community Management, página LIDE, New Dimensions, Bridges to the Future | |
+| Facebook | Página LIDE, New Dimensions, CM Lide, Bridges to the Future ("Share now") | El Quantificador (su propio post) |
 | Instagram | elquantificador (su propio post), newdimensions_ec | laboratoriolide (si es colaborador, además acepta la colaboración) |
-| X | @LaboratorioLIDE, @newdimension_ec | |
+| X | @ElQuantificador (su propio post), @LaboratorioLIDE, @newdimension_ec | |
+
+- El Quantificador da like y repost a su propio post en LinkedIn, X e
+  Instagram, y like en Facebook. Hazlo primero, con El Quantificador como
+  cuenta activa, antes de cambiar a las otras cuentas (pedido de Daniel del
+  7 de diciembre de 2026). Si ya tiene like, no lo quites.
 
 - Repost sin comentario. Nunca agregues texto propio.
 - En X usa "Repost", nunca "Quote". Confirma que el botón quedó en
