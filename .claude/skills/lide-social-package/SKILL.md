@@ -127,8 +127,18 @@ cambia los posts.
 
 ## 4. La carpeta del paquete
 
-Guarda todo en `C:\Users\Daniel\Documents\Claude\Scheduled\<tema>\`, con
-`<tema>` corto y en minúsculas (por ejemplo `viz-60-fiestas-quito`):
+Guarda todo en
+`C:\Users\Daniel\Documents\GitHub\quantificador\.claude\paquetes\<tema>\`,
+con `<tema>` corto y en minúsculas (por ejemplo `viz-60-fiestas-quito`).
+
+La carpeta va dentro del repo `quantificador` porque las tareas programadas
+trabajan en ese repo y solo pueden subir archivos que estén dentro. El 8 de
+diciembre de 2026 el paquete estaba en `Documents\Claude\Scheduled\` y la
+tarea de las 7:00 no pudo publicar nada. Git ignora `.claude/paquetes/` por
+la línea `/.claude/paquetes/` de `.git/info/exclude`; si falta, agrégala.
+Los paquetes anteriores al 8 de diciembre siguen en `Documents\Claude\Scheduled\`.
+
+El paquete lleva:
 
 - `textos.md`: el texto exacto de cada red, cada uno bajo un título con el
   nombre de la red y entre `--- inicio ---` y `--- fin ---`. El hilo de X va
