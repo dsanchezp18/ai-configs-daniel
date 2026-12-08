@@ -1,0 +1,13 @@
+interface:
+  display_name: OSI Publication Workflow
+  short_description: Prepare and publish OSI statistical reports
+  default_prompt: Help me prepare an OSI publication from proof to announcement.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
