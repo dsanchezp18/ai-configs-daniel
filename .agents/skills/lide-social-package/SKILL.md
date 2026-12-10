@@ -143,7 +143,7 @@ cambia los posts.
 
 ## 4. La carpeta del paquete
 
-Guarda todo en `C:\Users\Daniel\Documents\Claude\Scheduled\<tema>\`, con
+Guarda todo en `C:\Users\Daniel\Documents\GitHub\quantificador\.claude\paquetes\<tema>\`, con
 `<tema>` corto y en minúsculas (por ejemplo `viz-60-fiestas-quito`):
 
 - `textos.md`: el texto exacto de cada red, cada uno bajo un título con el

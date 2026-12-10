@@ -14,10 +14,11 @@ Responde en español, con tuteo y sin rayas largas (em dashes).
 
 Antes de escribir las tareas, ten todo esto:
 
-- La carpeta del paquete: `C:\Users\Daniel\Documents\Claude\Scheduled\<tema>\`.
+- La carpeta del paquete: `C:\Users\Daniel\Documents\GitHub\quantificador\.claude\paquetes\<tema>\`.
   Lee `textos.md`. De ahí salen la fecha y hora de publicación, el enlace de
   la página, si laboratoriolide va como colaborador en Instagram y qué redes
-  llevan texto (Threads y Bluesky son opcionales).
+  llevan texto. Incluye Threads y Bluesky salvo que Daniel indique lo
+  contrario o sea imposible publicar; explica cualquier omisión.
 - El número y el título de la visualización, y la frase con que empieza el
   post. Las tareas de las 8:00 y las 9:00 usan esa frase para encontrar los
   posts.
@@ -41,7 +42,7 @@ lado. Por defecto:
 |---|---|---|---|
 | 5:30 | Merge de los PR y deploy | `merge-viz-<n>-<tema>` | `quantificador-viz-publishing` (excepción del día de lanzamiento y "Páginas con fecha futura") |
 | 7:00 | Publicar en LinkedIn, Facebook, Instagram, X y Threads | `publicar-redes-viz-<n>-<tema>` | `lide-social-media`, secciones 2, 3 y 5 |
-| 8:00 | Bluesky, si el paquete lo trae, y likes y reposts | `amplificar-viz-<n>-<tema>` | `lide-social-media`, secciones 3, 4 y 5 |
+| 8:00 | Bluesky y likes y reposts | `amplificar-viz-<n>-<tema>` | `lide-social-media`, secciones 3, 4 y 5 |
 | 9:00 | Enlace de LinkedIn en el catálogo y en la página | `catalogo-linkedin-viz-<n>-<tema>` | `lide-social-media`, sección 7 |
 
 Muestra la tabla con la fecha completa y espera el visto bueno de Daniel.
@@ -89,7 +90,8 @@ Datos y permiso de cada tarea:
   material de la carpeta, y escribir `enlaces.json`. Sin likes, reposts ni
   Bluesky.
 - **8:00, Bluesky y amplificación.** La frase con que empieza el post.
-  Permiso: un post en Bluesky si el paquete lo trae, y likes, reposts y
+  Permiso: un post en Bluesky, salvo que Daniel lo excluya o sea imposible,
+  y likes, reposts y
   compartidos con las cuentas de la sección 4, y un aviso a Daniel con
   PushNotification si en Instagram o X falta alguna cuenta. El prompt pide
   empezar por Instagram y X. Nada de "Quote", comentarios ni borrados.

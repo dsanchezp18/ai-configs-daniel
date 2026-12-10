@@ -313,7 +313,7 @@ horas son de Daniel (hora Central; las 7:00 son las 8:00 en Quito):
 |---|---|---|
 | 5:30 | Merge del PR del gráfico y del PR del sitio, y deploy para que la página esté en línea | `quantificador-viz-publishing` |
 | 7:00 | Publicar desde el paquete en LinkedIn, Facebook, Instagram, X y Threads | Secciones 2, 3 y 5 |
-| 8:00 | Bluesky, si el paquete lo trae, y likes y reposts | Secciones 3, 4 y 5 |
+| 8:00 | Bluesky y likes y reposts | Secciones 3, 4 y 5 |
 | 9:00 | Enlace de LinkedIn en el catálogo y en la página | Sección 7 |
 
 Cada tarea lee `enlaces.json` de la carpeta del paquete, que deja la de las
