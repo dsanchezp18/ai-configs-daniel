@@ -133,13 +133,13 @@ ni lo adelantes: omite esa red y dilo en el reporte.
 
 | Red | Like y repost (o compartir) | Solo like |
 |---|---|---|
-| LinkedIn | El Quantificador (su propio post), LIDE Community Management, página LIDE, New Dimensions, Bridges to the Future | |
+| LinkedIn | LIDE Community Management, página LIDE, New Dimensions, Bridges to the Future | El Quantificador (su propio post) |
 | Facebook | Página LIDE, New Dimensions, CM Lide, Bridges to the Future ("Share now") | El Quantificador (su propio post) |
 | Instagram | elquantificador (su propio post), newdimensions_ec | laboratoriolide (si es colaborador, además acepta la colaboración) |
 | X | @ElQuantificador (su propio post), @LaboratorioLIDE, @newdimension_ec | |
 
-- El Quantificador da like y repost a su propio post en LinkedIn, X e
-  Instagram, y like en Facebook. Hazlo primero, con El Quantificador como
+- El Quantificador da like y repost a su propio post en X e Instagram, y
+  solo like en LinkedIn y Facebook. Hazlo primero, con El Quantificador como
   cuenta activa, antes de cambiar a las otras cuentas (pedido de Daniel del
   7 de diciembre de 2026). Si ya tiene like, no lo quites.
 
@@ -162,6 +162,11 @@ ni lo adelantes: omite esa red y dilo en el reporte.
   "Like", pulsa una vez más. Si sigue sin quedar, o si Instagram no ofrece
   "Repost" en el propio post, no lo cuentes como hecho y ponlo en la primera
   línea del reporte.
+- Reglas fijas de self like (Daniel, 9 de diciembre de 2026): en Instagram,
+  @elquantificador siempre da like y repost a su propio post, nunca se omite.
+  En LinkedIn, la página El Quantificador solo da like a su propio post, sin
+  repost. Toda tarea de amplificación de un post de El Quantificador debe
+  listar estos dos pasos.
 - Si el post lo publicó LIDE (por ejemplo, un servicio de laboratoriolide),
   elquantificador también le da like y repost en Instagram.
 
