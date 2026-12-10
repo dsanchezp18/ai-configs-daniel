@@ -38,7 +38,15 @@ Meta business_id: 1285696443612615.
 ## 2. El paquete
 
 Publica solo desde la carpeta que dejó `lide-social-package`, en
-`C:\Users\Daniel\Documents\Claude\Scheduled\<tema>\`:
+`C:\Users\Daniel\Documents\GitHub\quantificador\.claude\paquetes\<tema>\`
+(los paquetes anteriores al 8 de diciembre de 2026 están en
+`C:\Users\Daniel\Documents\Claude\Scheduled\<tema>\`). En una tarea
+programada, `file_upload` solo lee archivos dentro de la carpeta de trabajo
+de la tarea, el repo `quantificador`. Si la subida es rechazada, no pidas
+acceso a otra carpeta ni copies archivos para saltar el bloqueo: avisa a
+Daniel en ese momento con PushNotification y sigue con las demás redes.
+
+El paquete lleva:
 
 - `textos.md`: el texto exacto de cada red, entre `--- inicio ---` y
   `--- fin ---`. Cópialo tal cual. No lo reescribas, no lo resumas y no
