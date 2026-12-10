@@ -58,7 +58,8 @@ Reglas por red:
 | Threads | Hasta 500 caracteres; mejor 200 a 400 | Opcional, enlace completo | 0 a 1 |
 | Bluesky | Hasta 300 caracteres, el enlace cuenta completo | Opcional | 0 a 2 |
 
-Threads y Bluesky van solo si Daniel los pide. Bluesky no se puede programar
+X, Threads y Bluesky van en todos los paquetes, salvo que Daniel diga lo
+contrario. Bluesky no se puede programar
 y cada imagen lleva texto alternativo. Escríbelo en `textos.md`, una línea
 por imagen. Cuenta los caracteres de Bluesky antes de entregar.
 
@@ -99,7 +100,21 @@ Más información: elquantificador.org/talleres
 
 - Hazlos en Claude Design (artifact de tipo Design), no en Canva. Daniel
   encontró que los de Canva se ven "muy AI".
-- Carrusel de 3 artes en 1080 × 1350.
+- Tamaños por red. Cada arte va en dos versiones:
+
+  | Versión | Tamaño | Redes |
+  |---|---|---|
+  | Vertical (`_v`) | 1080 × 1350 (4:5) | Instagram, Threads, LinkedIn (imagen y PDF del carrusel) |
+  | Horizontal (`_h`) | 1920 × 1080 (16:9) | Facebook, X, Bluesky |
+
+  En Facebook el vertical se ve angosto (Daniel, 7 de diciembre de 2026).
+  La versión horizontal no es el vertical estirado ni con franjas a los
+  lados: rediseña el board para el ancho, con el texto a un lado y la
+  ilustración o el dato al otro. Cada versión es su propio board.
+- Carrusel: 3 artes en 1080 × 1350 para Instagram y el PDF de LinkedIn, y
+  las mismas artes en 1920 × 1080 para Facebook, X y Bluesky. Si el post solo
+  lleva gráficos del repo (PNG 4 × 5), haz además una portada horizontal de
+  1920 × 1080 para Facebook, X y Bluesky.
 - Colores de El Quantificador: azul #006b8f (oscuro #00566f), rojo de
   categoría #a8363d. Colores del logo: cian #00a1cb, rojo #d54d54, naranja
   #ef9f4e, pizarra #647a8f. Letra Open Sans.
@@ -112,7 +127,8 @@ Más información: elquantificador.org/talleres
 - En un calendario pon el mes bajo cada número ("Dic"), no "Clase 1".
 - Para gráficos de datos, sigue `HOUSE_STYLE.md` y `AGENTS.md` del repo
   `graficos-el-quantificador`.
-- Exporta cada arte a JPG 1080 × 1350 con Playwright desde el HTML del board.
+- Exporta cada arte a JPG en su tamaño (1080 × 1350 o 1920 × 1080) con
+  Playwright desde el HTML del board.
   Cambia las rutas `/_blob/` por rutas locales. Une los JPG en un PDF con PIL
   para LinkedIn.
 - Reels: video vertical de 1080 × 1920. Si el diseño es 1080 × 1350, ponlo
@@ -134,7 +150,8 @@ Guarda todo en `C:\Users\Daniel\Documents\Claude\Scheduled\<tema>\`, con
   nombre de la red y entre `--- inicio ---` y `--- fin ---`. El hilo de X va
   como posts separados, cada uno con su número.
 - Las imágenes en JPG, numeradas en el orden de publicación
-  (`1_<nombre>.jpg`, `2_<nombre>.jpg`).
+  y con la versión al final (`1_<nombre>_v.jpg`, `1_<nombre>_h.jpg`,
+  `2_<nombre>_v.jpg`...).
 - El PDF del carrusel para LinkedIn, con el título que debe llevar.
 - Al inicio de `textos.md`, en pocas líneas: la fecha y hora de publicación,
   el enlace del artículo o la página, si laboratoriolide va como colaborador

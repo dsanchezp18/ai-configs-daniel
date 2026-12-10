@@ -30,7 +30,8 @@ Archivos de apoyo:
 | Threads | @elquantificador (https://www.threads.com/@elquantificador) | No se amplifica |
 | Bluesky | elquantificador.bsky.social (https://bsky.app/profile/elquantificador.bsky.social) | No se amplifica |
 
-Threads y Bluesky van solo si Daniel los pide o si el paquete trae su texto.
+X, Threads y Bluesky van en cada publicación. Omite una de ellas solo si
+Daniel lo dice o si es imposible publicar ahí, y explica por qué en el reporte.
 
 Meta business_id: 1285696443612615.
 
@@ -43,7 +44,9 @@ Publica solo desde la carpeta que dejó `lide-social-package`, en
   `--- fin ---`. Cópialo tal cual. No lo reescribas, no lo resumas y no
   agregues emojis, hashtags ni menciones. Solo puedes ajustar cómo se escribe
   la mención de LinkedIn en el autocompletado.
-- Las imágenes JPG numeradas en orden y el PDF del carrusel para LinkedIn.
+- Las imágenes JPG numeradas en orden, en versión vertical (`_v`,
+  1080 × 1350) y horizontal (`_h`, 1920 × 1080), y el PDF del carrusel para
+  LinkedIn.
 
 Si falta un archivo, detente en las redes que lo necesitan y avísalo. Si no
 hay paquete, pide a Daniel que lo prepare con `lide-social-package`.
@@ -55,6 +58,11 @@ página ya está en línea (con `lide-web-review`, o viendo que la URL responde
 ## 3. Publicar
 
 - Publica siempre desde El Quantificador, nunca desde LIDE.
+- Usa en cada red la versión de imagen que le toca: vertical (`_v`,
+  1080 × 1350) en Instagram, Threads y LinkedIn; horizontal (`_h`,
+  1920 × 1080) en Facebook, X y Bluesky. Si falta la horizontal, pídela a
+  `lide-social-package` antes de publicar en esas redes. No subas la
+  vertical a Facebook.
 - Instagram: laboratoriolide va como colaborador solo en los posts que
   Daniel indique. Si no lo dice, publica sin colaborador. Cuando va, entra
   después como laboratoriolide y acepta la invitación. Aparece como aviso
@@ -76,8 +84,14 @@ página ya está en línea (con `lide-web-review`, o viendo que la URL responde
 - Bluesky: no se puede programar. Se publica a mano o en la tarea de
   amplificación. En https://bsky.app/, confirma que el perfil activo es
   elquantificador.bsky.social. Antes de publicar, revisa el perfil: si hoy
-  ya hay un post con ese texto, no publiques otro. Abre "New post", usa el
-  parche de archivos de la sección 5 y sube hasta 4 imágenes en orden. Pon
+  ya hay un post con ese texto, no publiques otro. Abre "New post". El botón
+  "Add media to post" abre el selector del sistema aunque esté el parche de
+  archivos de la sección 5, así que no lo pulses. Crea tu propio
+  `<input type="file">` en la página, sube las imágenes ahí con
+  `file_upload` y pégalas en el campo de texto con un evento `paste` que
+  lleve los archivos en `clipboardData`. Revisa que cada imagen quede una
+  sola vez: a veces el pegado la agrega dos veces. Sube hasta 4 imágenes en
+  orden. Pon
   a cada imagen su texto alternativo de `textos.md` con el botón ALT. Pega
   el texto (máximo 300 caracteres; el contador no debe ponerse rojo) y
   publica una vez. La URL es
@@ -111,10 +125,15 @@ ni lo adelantes: omite esa red y dilo en el reporte.
 
 | Red | Like y repost (o compartir) | Solo like |
 |---|---|---|
-| LinkedIn | LIDE Community Management, página LIDE, New Dimensions | Bridges to the Future |
-| Facebook | Página LIDE, New Dimensions, CM Lide ("Share now") | El Quantificador (su propio post), Bridges to the Future |
-| Instagram | newdimensions_ec | laboratoriolide (si es colaborador, además acepta la colaboración) |
-| X | @LaboratorioLIDE, @newdimension_ec | |
+| LinkedIn | El Quantificador (su propio post), LIDE Community Management, página LIDE, New Dimensions, Bridges to the Future | |
+| Facebook | Página LIDE, New Dimensions, CM Lide, Bridges to the Future ("Share now") | El Quantificador (su propio post) |
+| Instagram | elquantificador (su propio post), newdimensions_ec | laboratoriolide (si es colaborador, además acepta la colaboración) |
+| X | @ElQuantificador (su propio post), @LaboratorioLIDE, @newdimension_ec | |
+
+- El Quantificador da like y repost a su propio post en LinkedIn, X e
+  Instagram, y like en Facebook. Hazlo primero, con El Quantificador como
+  cuenta activa, antes de cambiar a las otras cuentas (pedido de Daniel del
+  7 de diciembre de 2026). Si ya tiene like, no lo quites.
 
 - Repost sin comentario. Nunca agregues texto propio.
 - En X usa "Repost", nunca "Quote". Confirma que el botón quedó en
@@ -128,8 +147,13 @@ ni lo adelantes: omite esa red y dilo en el reporte.
   una cuenta no aparece en ese menú, no inicies sesión: avisa a Daniel en
   el reporte final.
 - Si el like ya está activo ("Unlike", "Remove Like"), no vuelvas a pulsarlo.
-- En Instagram, la cuenta autora a veces no retiene su propio like. Si el
-  botón vuelve a "Like", no lo cuentes como hecho.
+- En Instagram, elquantificador da like y repost a su propio post (pedido
+  de Daniel del 6 de diciembre de 2026). Hazlo primero, con elquantificador
+  como cuenta activa, antes de cambiar a las otras cuentas. La cuenta autora
+  a veces no retiene su propio like: recarga el post y, si el botón volvió a
+  "Like", pulsa una vez más. Si sigue sin quedar, o si Instagram no ofrece
+  "Repost" en el propio post, no lo cuentes como hecho y ponlo en la primera
+  línea del reporte.
 
 ### Instagram y X: revisa las cuentas antes de empezar
 
@@ -192,7 +216,10 @@ los likes y reposts a mano. Para que no vuelva a pasar:
 - En Meta, escribir un texto largo puede dar timeout pero igual termina.
   Revisa el texto con `innerText` del campo editable.
 - LinkedIn: adjunta el documento antes de escribir. Una vista previa de
-  enlace oculta la barra de archivos. Para reaccionar como otra cuenta, usa
+  enlace oculta la barra de archivos. Para una mención con @, escribe parte
+  del nombre, busca la opción con `find` y haz clic en su `ref`. Enter o un
+  clic por coordenadas dejan el nombre como texto normal. Revisa que la
+  mención quedó como enlace (`a.ql-mention`). Para reaccionar como otra cuenta, usa
   el botón "Open menu for switching identity" del post (búscalo por
   `data-urn`), elige la cuenta y pulsa Save.
 - Facebook: cambia de perfil con el avatar de arriba a la derecha > See all
