@@ -1,0 +1,10 @@
+interface:
+  display_name: "Diseño web de Daniel"
+  short_description: "Diseña y revisa páginas con el estilo de Daniel, sin textos en mayúsculas"
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
