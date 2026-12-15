@@ -96,7 +96,12 @@ orden de trabajo y las trampas ya conocidas.
    `#D95F02`, Ecuador `#146C94`, clases ordenadas, antes y después) y corre
    `python scripts/apply_chart_theme.py`, que no debe listar tu archivo.
    Verifica que valores, unidades, etiquetas y notas coincidan con el PNG y el
-   catálogo. Tipos
+   catálogo. Si el título del gráfico es el insight, escribe el descriptor
+   (qué se mide, dónde y cuándo) en `config.heading.subtitle`; si es
+   descriptivo, el `title` del shortcode incluye país y período. En
+   `source_note`, la primera mención de la encuesta lleva el nombre completo
+   y la sigla entre paréntesis, y el INEC va como `INEC (Ecuador)`. Nunca
+   publiques un JSON sin `source_note`. Tipos
    disponibles en `static/js/observable/observable-viz.js`: `bar` (con
    `callout`), `horizontal-bar` (`hide_legend`, `x_decimals`), `line`,
    `line-events` (`bands`, `reference_y`, `point_label`), `province-map` y `map`
@@ -128,6 +133,8 @@ orden de trabajo y las trampas ya conocidas.
    Después abre la página en el navegador, en escritorio y con un viewport de
    375 px: el gráfico debe dibujarse (no el PNG de respaldo), sin desborde
    horizontal, con leyendas y etiquetas legibles y sin errores en la consola.
+   Léelo como un lector nuevo: debe decir qué se mide, en qué país, en qué
+   período y qué es la encuesta o el registro de la fuente.
 
 8. **Pull request.** Rama, commit en inglés imperativo, push y PR con título y
    cuerpo en español. Cuando Netlify publique la vista previa, comprueba ahí el

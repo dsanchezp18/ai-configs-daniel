@@ -149,7 +149,11 @@ El caption debe pasar como un único texto completo por
 
 No separes el caption en varios llamados de wrap ni uses saltos manuales salvo
 que el usuario los solicite expresamente. Mantén títulos, subtítulos, etiquetas
-y caption coherentes con los datos realmente representados. Usa los
+y caption coherentes con los datos realmente representados. El título puede
+ser el insight, pero el subtítulo debe decir qué se mide, dónde (Ecuador, salvo
+que el gráfico compare países) y cuándo, y el `Fuente:` escribe el nombre
+completo de cada encuesta o registro en su primera mención, con la sigla entre
+paréntesis, y nombra el período de levantamiento. Usa los
 formateadores compartidos, como `label_number_intl()`,
 `label_percent_intl()` y `label_dollar_intl()`, para números en español.
 
