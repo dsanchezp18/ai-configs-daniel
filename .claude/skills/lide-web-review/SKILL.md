@@ -86,7 +86,9 @@ Revisa solo lo que pida el usuario, por ejemplo:
 - problemas de navegación;
 - contenido repetido o contradictorio;
 - errores de ortografía evidentes;
-- datos de contacto o llamados a la acción viejos.
+- datos de contacto o llamados a la acción viejos;
+- gráficos que no dicen qué miden, en qué país y período, o que nombran la
+  encuesta solo con la sigla.
 
 Separa los errores de hecho de las sugerencias editoriales.
 
