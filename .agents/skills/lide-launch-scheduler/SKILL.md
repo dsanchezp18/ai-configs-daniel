@@ -42,7 +42,7 @@ lado. Por defecto:
 |---|---|---|---|
 | 5:30 | Merge de los PR y deploy | `merge-viz-<n>-<tema>` | `quantificador-viz-publishing` (excepción del día de lanzamiento y "Páginas con fecha futura") |
 | 7:00 | Publicar en LinkedIn, Facebook, Instagram, X y Threads | `publicar-redes-viz-<n>-<tema>` | `lide-social-media`, secciones 2, 3 y 5 |
-| 8:00 | Bluesky y likes y reposts | `amplificar-viz-<n>-<tema>` | `lide-social-media`, secciones 3, 4 y 5 |
+| 8:00 | Bluesky y likes | `amplificar-viz-<n>-<tema>` | `lide-social-media`, secciones 3, 4 y 5 |
 | 9:00 | Enlace de LinkedIn en el catálogo y en la página | `catalogo-linkedin-viz-<n>-<tema>` | `lide-social-media`, sección 7 |
 
 Muestra la tabla con la fecha completa y espera el visto bueno de Daniel.
@@ -87,14 +87,14 @@ Datos y permiso de cada tarea:
   catálogo ni buscar el enlace de LinkedIn.
 - **7:00, posts.** Las redes que lleva el paquete y si laboratoriolide va
   como colaborador. Permiso: un post de El Quantificador por red con el
-  material de la carpeta, y escribir `enlaces.json`. Sin likes, reposts ni
-  Bluesky.
+  material de la carpeta, y escribir `enlaces.json`. Sin likes ni Bluesky.
 - **8:00, Bluesky y amplificación.** La frase con que empieza el post.
   Permiso: un post en Bluesky, salvo que Daniel lo excluya o sea imposible,
-  y likes, reposts y
-  compartidos con las cuentas de la sección 4, y un aviso a Daniel con
+  likes con las cuentas de la sección 4, y un aviso a Daniel con
   PushNotification si en Instagram o X falta alguna cuenta. El prompt pide
-  empezar por Instagram y X. Nada de "Quote", comentarios ni borrados.
+  empezar por Instagram y X. Nada de "Repost", "Quote", "Share",
+  comentarios ni borrados: ninguna cuenta comparte los posts (pedido de
+  Daniel, 21 de diciembre de 2026).
 - **9:00, enlace de LinkedIn.** Los Chart ID, la ruta del archivo de la
   página y los nombres de las ramas (`catalogo-linkedin-<n>` y
   `linkedin-viz-<n>`). Permiso: un PR en cada repo, mergeado tras el CI. Sin

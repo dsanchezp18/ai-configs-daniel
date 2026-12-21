@@ -16,7 +16,8 @@ Para Instagram, seguir también `references/platform-spec.md` de `lide-social-pa
 
 ## Reglas de seguridad y autorización
 
-- Las reacciones, reposts y compartidos son interacciones públicas. Requieren la confirmación aplicable al alcance concreto de la campaña.
+- Ninguna cuenta hace repost, “Repost”, “Share” ni compartido de un post, nunca; solo like (pedido de Daniel, 21 de diciembre de 2026). Esto incluye a `@elquantificador` con su propio post en Instagram y X y el “Share now” de Facebook. Reemplaza las reglas anteriores de self repost.
+- Las reacciones son interacciones públicas. Requieren la confirmación aplicable al alcance concreto de la campaña.
 - La autorización para interactuar no autoriza a publicar contenido nuevo.
 - No guardar ni reproducir contraseñas, códigos OTP, códigos de seguridad o datos de recuperación.
 - Si aparece CAPTCHA, autenticación, código de seguridad o 2FA, el usuario debe resolverlo.
@@ -28,10 +29,10 @@ Para Instagram, seguir también `references/platform-spec.md` de `lide-social-pa
 
 | Plataforma | Fuente | Cuentas o páginas | Acciones según el alcance autorizado |
 | --- | --- | --- | --- |
-| X | Post o hilo publicado de `@ElQuantificador` | `@ElQuantificador`, `@LaboratorioLIDE`, `@newdimension_ec` | Like y Repost únicamente en los posts incluidos en el alcance |
-| LinkedIn | Publicación preparada en LIDE Social | El Quantificador, LIDE Community Management, Ecuadorian Development Research Lab (LIDE), New Dimensions; Bridges to the Future solo reacción | Reacción y repost solo si están autorizados |
-| Facebook | Publicación preparada en LIDE Social | El Quantificador (solo reacción), Laboratorio LIDE, CM Lide, New Dimensions; Bridges to the Future solo reacción | Reacción y compartir solo si están autorizados |
-| Instagram | Reel o post de `@elquantificador` | `@elquantificador`, `@laboratoriolide`, `@newdimensions_ec` | Like y repost solo si están autorizados |
+| X | Post o hilo publicado de `@ElQuantificador` | `@ElQuantificador`, `@LaboratorioLIDE`, `@newdimension_ec` | Like únicamente en los posts incluidos en el alcance |
+| LinkedIn | Publicación preparada en LIDE Social | El Quantificador, LIDE Community Management, Ecuadorian Development Research Lab (LIDE), New Dimensions, Bridges to the Future | Like solo si está autorizado |
+| Facebook | Publicación preparada en LIDE Social | El Quantificador, Laboratorio LIDE, CM Lide, New Dimensions, Bridges to the Future | Like solo si está autorizado |
+| Instagram | Reel o post de `@elquantificador` | `@elquantificador`, `@laboratoriolide`, `@newdimensions_ec` | Like solo si está autorizado |
 
 Los nombres de perfiles y páginas no deben inferirse entre plataformas. Antes de actuar, verificar el nombre y la URL de la identidad activa.
 
@@ -49,7 +50,7 @@ Los nombres de perfiles y páginas no deben inferirse entre plataformas. Antes d
 Publicar requiere una autorización independiente y explícita.
 
 1. Verificar que el copy corresponde a la plataforma y que el enlace sea el oficial.
-2. Confirmar que el archivo adjunto sea el correcto antes de seleccionar el botón final de publicar o compartir.
+2. Confirmar que el archivo adjunto sea el correcto antes de seleccionar el botón final de publicación.
 3. Después de publicar, verificar el aviso de éxito, la publicación en el perfil o página y la URL canónica.
 4. Si aparece un borrador o una publicación equivocada, no eliminarla ni descartarla sin autorización específica. Tras una eliminación autorizada, verificar el aviso de que fue retirada.
 
@@ -69,22 +70,18 @@ Publicar requiere una autorización independiente y explícita.
 3. Cambia a `@LaboratorioLIDE` mediante “Cambiar cuentas”.
 4. Abre el mismo enlace y verifica nuevamente que el autor sea `@ElQuantificador`.
 5. Pulsa “Me gusta”. Si aparece “Unlike” o “Liked”, el like ya está marcado: no vuelvas a pulsarlo.
-6. Pulsa “Repost” y selecciona “Repost”. No selecciones “Quote”.
-7. Verifica el repost desde el perfil de LIDE, en la pestaña “Reposts”, o mediante el estado “Reposted” en la publicación.
-8. Repite los pasos 3–7 con `@newdimension_ec`.
-9. Repite las mismas acciones con `@ElQuantificador` cuando el alcance confirmado incluya la cuenta original.
-10. Para cada cuenta, confirma los posts exactos incluidos en el alcance. No asumir que todos los tuits de un hilo deben recibir Like o Repost.
-11. Deja abierta la cuenta activa y registra las acciones completadas.
+6. Repite los pasos 3–5 con `@newdimension_ec`.
+7. Repite las mismas acciones con `@ElQuantificador` cuando el alcance confirmado incluya la cuenta original.
+8. Para cada cuenta, confirma los posts exactos incluidos en el alcance. No asumir que todos los tuits de un hilo deben recibir Like.
+9. Deja abierta la cuenta activa y registra las acciones completadas.
 
 ### Qué no hacer en X
 
 - No pulsar “New post”, “Post” o “Post all”.
-- No pulsar “Share”.
+- No pulsar “Repost” ni “Share” (pedido de Daniel, 21 de diciembre de 2026).
 - No elegir “Quote”.
 - No cargar imágenes.
 - No escribir respuestas, comentarios ni publicaciones nuevas.
-
-Nota: X usa “Repost”; la referencia a “Instagram” en versiones anteriores de esta guía era incorrecta.
 
 ## Flujo para LinkedIn
 
@@ -95,9 +92,9 @@ LinkedIn no puede interactuar directamente con el hilo de X. El agente debe trab
 3. Comprueba que el texto, el enlace, los hashtags y las imágenes coincidan con el paquete.
 4. Si la publicación todavía no existe, detenerse. Publicar requiere una autorización independiente y explícita.
 5. Si el alcance confirmado es solo de interacción, añade la reacción solicitada.
-6. Usa “Repost” únicamente si está incluido en la autorización. No agregues comentarios propios.
+6. No uses “Repost” ni compartas la publicación (pedido de Daniel, 21 de diciembre de 2026). No agregues comentarios propios.
 7. Si la reacción ya está seleccionada, no vuelvas a pulsarla.
-8. Verifica el resultado desde la publicación y, cuando esté disponible, desde la actividad o los reposts del perfil o página.
+8. Verifica el resultado desde la publicación y, cuando esté disponible, desde la actividad del perfil o página.
 9. No abrir “Start a post”, no crear una copia y no adjuntar archivos fuera de lo indicado en LIDE Social.
 10. Si la vista directa de la publicación falla, usar la página de publicaciones publicadas de la administración de la empresa y volver a verificar el autor y la publicación antes de actuar.
 
@@ -110,12 +107,10 @@ Facebook no puede interactuar directamente con el hilo de X. El agente debe trab
 3. Comprueba que el texto, el enlace, los hashtags y las imágenes coincidan con el paquete.
 4. Si la publicación todavía no existe, detenerse. Publicar requiere una autorización independiente y explícita.
 5. Si el alcance confirmado es solo de interacción, añade la reacción solicitada.
-6. Pulsa “Share” solo si compartir está incluido expresamente en el alcance.
-7. Confirma el destino del share antes de ejecutarlo. No compartir hacia otra cuenta o página no indicada.
-8. Si la reacción ya está activa, no vuelvas a pulsarla.
-9. Verifica la reacción y el share desde el perfil o página correspondiente.
-10. No abrir “Create post”, no publicar una copia y no añadir comentarios no solicitados.
-11. Registrar la audiencia del share cuando Facebook la muestre. Un aviso de éxito, como `Your Post is successfully shared`, confirma la acción; cerrar el diálogo no basta.
+6. No pulses “Share” ni “Share now” (pedido de Daniel, 21 de diciembre de 2026).
+7. Si la reacción ya está activa, no vuelvas a pulsarla.
+8. Verifica la reacción desde el perfil o página correspondiente.
+9. No abrir “Create post”, no publicar una copia y no añadir comentarios no solicitados.
 
 ## Flujo para Instagram
 
@@ -128,7 +123,7 @@ Facebook no puede interactuar directamente con el hilo de X. El agente debe trab
 5. Para un Reel, preparar un video vertical de 1080 x 1920. Si el original es 1080 x 1350 o tiene otra relación de aspecto, integrarlo en un lienzo de 1080 x 1920 antes de cargarlo, conservando el diseño completo y usando márgenes o fondo de marca cuando sea necesario.
 6. Mantener texto, logos y llamadas a la acción dentro de márgenes seguros, lejos de los controles inferiores, la descripción y los bordes laterales.
 7. Desactivar la publicación simultánea en Threads salvo instrucción expresa.
-8. Pulsar compartir solo con autorización de publicación y esperar la confirmación `Your reel has been shared` o el equivalente para posts.
+8. Pulsar el botón final de publicación solo con autorización de publicación y esperar la confirmación `Your reel has been shared` o el equivalente para posts.
 9. Si la carga queda en `Sharing`, mantener el navegador interno visible y en primer plano, esperar y volver a comprobar el estado. No dar la publicación por hecha hasta verla en el perfil y obtener la URL canónica.
 10. Abrir el Reel o post recién publicado y comprobar que el diseño se ve entero en la previsualización de Instagram, no solo en el archivo local.
 
@@ -138,9 +133,9 @@ Facebook no puede interactuar directamente con el hilo de X. El agente debe trab
 2. Confirmar autor y contenido antes de interactuar.
 3. Para cambiar de identidad, usar Más > Switch accounts y elegir `@laboratoriolide` o `@newdimensions_ec` de la lista. Si en lugar de la lista aparece un formulario de inicio de sesión, la cuenta no está guardada en ese Chrome: cerrar el formulario sin escribir nada y avisar a Daniel en ese momento, como dice la sección 4 de `SKILL.md` (Instagram y X: revisa las cuentas antes de empezar).
 4. Aplicar Like solo cuando no esté activo. `Unlike` confirma el Like activo.
-5. Aplicar Repost solo cuando esté autorizado y verificar que el control muestre `Reposted` o que exista evidencia equivalente en la cuenta activa.
-6. Antes de cambiar de identidad, `@elquantificador` da Like y Repost a su propio post (pedido de Daniel del 6 de diciembre de 2026). La cuenta autora puede no retener un Like propio: recargar el post y, si el control volvió a `Like`, pulsar una vez más. Si sigue sin quedar, o si Instagram no ofrece Repost en el propio post, no registrarlo como completado y ponerlo en la primera línea del reporte. En un post de `@laboratoriolide`, `@elquantificador` también da Like y Repost.
-7. Si un Repost no cambia de estado tras una comprobación fresca de la interfaz, no insistir ni reportarlo como terminado. Registrar la acción como no completada y el motivo.
+5. No usar Repost ni compartir el post desde ninguna cuenta (pedido de Daniel, 21 de diciembre de 2026).
+6. Antes de cambiar de identidad, `@elquantificador` da Like a su propio post (pedido de Daniel del 6 de diciembre de 2026). La cuenta autora puede no retener un Like propio: recargar el post y, si el control volvió a `Like`, pulsar una vez más. Si sigue sin quedar, no registrarlo como completado y ponerlo en la primera línea del reporte. En un post de `@laboratoriolide`, `@elquantificador` también da Like.
+7. Si un Like no cambia de estado tras una comprobación fresca de la interfaz, no insistir ni reportarlo como terminado. Registrar la acción como no completada y el motivo.
 
 ### Qué no hacer en Instagram
 
@@ -159,7 +154,7 @@ El agente debe detenerse y pedir instrucciones si:
 - el autor o la cuenta activa no coincide;
 - falta el post preparado en LIDE Social, el enlace oficial, la imagen o el video;
 - la plataforma abre un editor o muestra un botón de publicación;
-- no está claro si corresponde publicar, reaccionar, repostear o compartir;
+- no está claro si corresponde publicar o reaccionar;
 - aparece CAPTCHA, OTP, 2FA o una verificación de seguridad;
 - una acción produce un error o no cambia de estado después de una verificación;
 - la interfaz ofrece “Quote”, “Create post” u otra acción distinta de la autorizada;
@@ -173,7 +168,6 @@ Al terminar, el agente debe informar por plataforma y cuenta:
 - cuenta o página activa;
 - publicaciones nuevas verificadas;
 - likes o reacciones completados;
-- reposts o shares completados, con su audiencia cuando Facebook la muestre;
 - acciones que ya estaban hechas;
 - acciones no completadas y motivo;
 - URL que queda abierta para revisión.
