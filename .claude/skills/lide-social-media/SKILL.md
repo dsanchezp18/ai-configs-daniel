@@ -1,6 +1,6 @@
 ---
 name: lide-social-media
-description: "Publicar, corregir y amplificar los posts de El Quantificador y LIDE en LinkedIn, X, Instagram, Facebook, Threads y Bluesky a partir del paquete que deja lide-social-package. Publica con el navegador, da likes y reposts desde las otras cuentas, corrige posts y actualiza los enlaces en el sitio y el catálogo. No redacta textos ni hace artes: eso lo hace lide-social-package."
+description: "Publicar, corregir y amplificar los posts de El Quantificador y LIDE en LinkedIn, X, Instagram, Facebook, Threads y Bluesky a partir del paquete que deja lide-social-package. Publica con el navegador, da likes desde las otras cuentas (nunca reposts ni compartidos), corrige posts y actualiza los enlaces en el sitio y el catálogo. No redacta textos ni hace artes: eso lo hace lide-social-package."
 ---
 
 # Redes sociales de El Quantificador y LIDE
@@ -110,10 +110,14 @@ página ya está en línea (con `lide-web-review`, o viendo que la URL responde
   no salieron). Las claves son `linkedin`, `linkedin_urn`, `facebook`,
   `instagram`, `x`, `threads` y `bluesky`. Otras tareas leen ese archivo.
 
-## 4. Likes y reposts
+## 4. Likes
 
-Patrón de los posts anteriores. Si hay duda, abre un post viejo y mira quién
-reaccionó y quién compartió.
+Regla fija (pedido de Daniel, 21 de diciembre de 2026): ninguna cuenta hace
+repost, "Repost", "Share" ni compartido de un post, nunca. Solo like. Esto
+incluye a El Quantificador con su propio post en Instagram y X y el "Share
+now" de Facebook. Reemplaza las reglas de self repost del 6, 7 y 9 de
+diciembre de 2026. Los posts anteriores al 21 de diciembre tienen reposts: no
+los tomes como modelo.
 
 Primero encuentra cada post publicado y guarda su enlace:
 
@@ -131,50 +135,46 @@ Primero encuentra cada post publicado y guarda su enlace:
 Si un post no salió (sigue programado, falló o no aparece), no lo publiques
 ni lo adelantes: omite esa red y dilo en el reporte.
 
-| Red | Like y repost (o compartir) | Solo like |
-|---|---|---|
-| LinkedIn | LIDE Community Management, página LIDE, New Dimensions, Bridges to the Future | El Quantificador (su propio post) |
-| Facebook | Página LIDE, New Dimensions, CM Lide, Bridges to the Future ("Share now") | El Quantificador (su propio post) |
-| Instagram | elquantificador (su propio post), newdimensions_ec | laboratoriolide (si es colaborador, además acepta la colaboración) |
-| X | @ElQuantificador (su propio post), @LaboratorioLIDE, @newdimension_ec | |
+| Red | Cuentas que dan like |
+|---|---|
+| LinkedIn | El Quantificador (su propio post), LIDE Community Management, página LIDE, New Dimensions, Bridges to the Future |
+| Facebook | El Quantificador (su propio post), CM Lide, página LIDE, New Dimensions, Bridges to the Future |
+| Instagram | elquantificador (su propio post), laboratoriolide (si es colaborador, además acepta la colaboración), newdimensions_ec |
+| X | @ElQuantificador (su propio post), @LaboratorioLIDE, @newdimension_ec |
 
-- El Quantificador da like y repost a su propio post en X e Instagram, y
-  solo like en LinkedIn y Facebook. Hazlo primero, con El Quantificador como
-  cuenta activa, antes de cambiar a las otras cuentas (pedido de Daniel del
-  7 de diciembre de 2026). Si ya tiene like, no lo quites.
-
-- Repost sin comentario. Nunca agregues texto propio.
-- En X usa "Repost", nunca "Quote". Confirma que el botón quedó en
-  "Reposted".
-- En Facebook, confirma el destino del compartido y espera el aviso "Your
-  Post is successfully shared". Cerrar el diálogo no basta.
+- El Quantificador da like a su propio post en todas las redes. Hazlo
+  primero, con El Quantificador como cuenta activa, antes de cambiar a las
+  otras cuentas (pedido de Daniel del 7 de diciembre de 2026). Si ya tiene
+  like, no lo quites.
+- No pulses "Repost", "Quote", "Share" ni "Share now", aunque estén a la
+  vista, y no agregues comentarios.
 - Threads y Bluesky no se amplifican.
-- En un hilo de X, da like y repost al primer post. A los demás posts del
-  hilo (artículo, promoción) solo dales like.
+- En un hilo de X, da like a cada post del hilo (el primero, el del
+  artículo y el de la promoción).
 - En X, cambia de cuenta con el menú de la cuenta abajo a la izquierda. Si
   una cuenta no aparece en ese menú, no inicies sesión: avisa a Daniel en
   el reporte final.
 - Si el like ya está activo ("Unlike", "Remove Like"), no vuelvas a pulsarlo.
-- En Instagram, elquantificador da like y repost a su propio post (pedido
-  de Daniel del 6 de diciembre de 2026). Hazlo primero, con elquantificador
-  como cuenta activa, antes de cambiar a las otras cuentas. La cuenta autora
-  a veces no retiene su propio like: recarga el post y, si el botón volvió a
-  "Like", pulsa una vez más. Si sigue sin quedar, o si Instagram no ofrece
-  "Repost" en el propio post, no lo cuentes como hecho y ponlo en la primera
-  línea del reporte.
-- Reglas fijas de self like (Daniel, 9 de diciembre de 2026): en Instagram,
-  @elquantificador siempre da like y repost a su propio post, nunca se omite.
-  En LinkedIn, la página El Quantificador solo da like a su propio post, sin
-  repost. Toda tarea de amplificación de un post de El Quantificador debe
-  listar estos dos pasos.
+- En Instagram, elquantificador da like a su propio post (pedido de Daniel
+  del 6 de diciembre de 2026). Hazlo primero, con elquantificador como cuenta
+  activa, antes de cambiar a las otras cuentas. La cuenta autora a veces no
+  retiene su propio like: recarga el post y, si el botón volvió a "Like",
+  pulsa una vez más. Si sigue sin quedar, no lo cuentes como hecho y ponlo en
+  la primera línea del reporte.
+- Reglas fijas de self like (Daniel, 9 de diciembre de 2026; sin repost desde
+  el 21 de diciembre de 2026): en Instagram, @elquantificador siempre da like
+  a su propio post, nunca se omite. En LinkedIn, la página El Quantificador da
+  like a su propio post. Toda tarea de amplificación de un post de El
+  Quantificador debe listar estos dos pasos.
 - Si el post lo publicó LIDE (por ejemplo, un servicio de laboratoriolide),
-  elquantificador también le da like y repost en Instagram.
+  El Quantificador le da like en las redes donde tiene cuenta (Instagram, X,
+  LinkedIn y Facebook).
 
 ### Instagram y X: revisa las cuentas antes de empezar
 
 El 4 de diciembre de 2026 la tarea de amplificación no hizo nada en
-Instagram ni en X y solo lo dijo al final del reporte. Daniel tuvo que dar
-los likes y reposts a mano. Para que no vuelva a pasar:
+Instagram ni en X y solo lo dijo al final del reporte. Daniel tuvo que
+hacerlo a mano. Para que no vuelva a pasar:
 
 1. Empieza por Instagram y X, antes que LinkedIn y Facebook.
 2. Instagram: en https://www.instagram.com/ pulsa Más > Switch accounts (o
@@ -188,7 +188,7 @@ los likes y reposts a mano. Para que no vuelva a pasar:
 4. Si falta alguna cuenta en Instagram o en X, avisa a Daniel en ese
    momento con PushNotification (cárgala con ToolSearch), sin esperar al
    final. El aviso dice la red, el enlace del post y lo que falta, por
-   ejemplo: "Instagram: falta like y repost de newdimensions_ec y like de
+   ejemplo: "Instagram: falta el like de newdimensions_ec y de
    laboratoriolide en https://www.instagram.com/p/.../". Daniel lo hace desde
    el teléfono. Si PushNotification no está disponible, pon ese pendiente en
    la primera línea del reporte.
@@ -258,7 +258,7 @@ los likes y reposts a mano. Para que no vuelva a pasar:
    pulsa Done.
 5. X publicado: no se pueden cambiar las imágenes. Borra el tweet y publica
    otro.
-6. Repite los likes y reposts.
+6. Repite los likes.
 
 ## 7. Actualizar el sitio web
 
@@ -300,8 +300,8 @@ está en `references/social-media-runbook.md`.
 
 ## 9. Reporte final
 
-Una línea por red y cuenta: qué quedó publicado y su enlace, qué likes y
-reposts se hicieron, quién tiene que aceptar algo (la colaboración de
+Una línea por red y cuenta: qué quedó publicado y su enlace, qué likes se
+hicieron, quién tiene que aceptar algo (la colaboración de
 Instagram, si la hubo) y qué no se pudo hacer y por qué.
 
 ## 10. Lanzamiento programado
@@ -313,7 +313,7 @@ horas son de Daniel (hora Central; las 7:00 son las 8:00 en Quito):
 |---|---|---|
 | 5:30 | Merge del PR del gráfico y del PR del sitio, y deploy para que la página esté en línea | `quantificador-viz-publishing` |
 | 7:00 | Publicar desde el paquete en LinkedIn, Facebook, Instagram, X y Threads | Secciones 2, 3 y 5 |
-| 8:00 | Bluesky y likes y reposts | Secciones 3, 4 y 5 |
+| 8:00 | Bluesky y likes | Secciones 3, 4 y 5 |
 | 9:00 | Enlace de LinkedIn en el catálogo y en la página | Sección 7 |
 
 Cada tarea lee `enlaces.json` de la carpeta del paquete, que deja la de las
