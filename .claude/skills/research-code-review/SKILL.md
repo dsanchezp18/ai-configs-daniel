@@ -1,6 +1,6 @@
 ---
 name: research-code-review
-description: Conduct a detailed review of research code or a research pipeline for substantive errors, agreement with the stated method, readability, and reproducibility. Use when a user requests a thorough review across scripts or stages; use language-specific reviewers for ordinary single-script reviews.
+description: Review research code or a pipeline for substantive errors, agreement with the stated method, readability and reproducibility. Use for thorough reviews across scripts; use language reviewers for one script.
 argument-hint: "[script, folder, or pipeline path]"
 allowed-tools: ["Read", "Write", "Grep", "Glob", "Bash"]
 ---

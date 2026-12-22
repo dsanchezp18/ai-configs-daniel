@@ -1,6 +1,6 @@
 ---
 name: pdf-reading
-description: Read, summarize, search, and extract structured artifacts from PDF files, especially papers and reports. Use when the user wants a PDF converted before reading, needs figures or tables pulled out, wants image labels or captions, or needs cleaner Markdown/text than reading the PDF directly.
+description: Read, summarize, search, and extract structured artifacts from PDF files, especially papers and reports. Use to read or convert a PDF, or to pull out figures, tables, labels or captions.
 ---
 
 # PDF Reading
