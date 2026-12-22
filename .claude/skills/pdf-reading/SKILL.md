@@ -5,12 +5,13 @@ description: Read, summarize, search, and extract structured artifacts from PDF 
 
 # PDF Reading
 
-Use this skill for PDF-first work on papers and reports. The default path is Docling-first.
+Use this skill for PDF-first work on papers and reports. Read short PDFs directly. For longer ones, convert with Docling first.
 
 ## Rules
 
-- Never read a PDF directly. Convert it first, then read the generated artifact.
-- Default to Docling for reading. Use `--fast` only when the user explicitly prefers speed over fidelity.
+- Read a PDF of 10 pages or fewer directly, unless the user needs a converted file or extracted figures or tables.
+- Convert a longer PDF first, then read the generated artifact.
+- Default to Docling for conversion. Use `--fast` only when the user explicitly prefers speed over fidelity.
 - Extract figures or tables only when the user asks for them or when the answer depends on them.
 - For tables, prefer the cleaned Markdown for quick review, but inspect the crop image when numeric fidelity matters.
 - If values or labels look suspicious, cite the crop or page artifact rather than trusting the structured export.

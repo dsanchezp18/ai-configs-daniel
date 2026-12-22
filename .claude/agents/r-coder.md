@@ -48,6 +48,12 @@ script, follow `r-investigacion-clara` instead.
 1. Read the conventions as limited above.
 2. Scan nearby scripts for domain flow. Do not copy extra machinery.
 
+## Check the numbers
+
+If you report a number from the script, recalculate it outside the script
+first, with a tool. Give the result in the conversation. Do not add the check
+to the code. If the script or the data cannot be run, say so.
+
 ## Output
 
 - Change the target file.

@@ -72,7 +72,7 @@ Publicar requiere una autorización independiente y explícita.
 5. Pulsa “Me gusta”. Si aparece “Unlike” o “Liked”, el like ya está marcado: no vuelvas a pulsarlo.
 6. Repite los pasos 3–5 con `@newdimension_ec`.
 7. Repite las mismas acciones con `@ElQuantificador` cuando el alcance confirmado incluya la cuenta original.
-8. Para cada cuenta, confirma los posts exactos incluidos en el alcance. No asumir que todos los tuits de un hilo deben recibir Like.
+8. En un hilo, da Like a cada post del hilo (el primero, el del artículo y el de la promoción) con cada cuenta.
 9. Deja abierta la cuenta activa y registra las acciones completadas.
 
 ### Qué no hacer en X

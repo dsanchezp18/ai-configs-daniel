@@ -14,9 +14,10 @@ Use the MapleStats tools (`plan_query`, `search_tools`, `call_tool`, with `wds_`
 1. **Find the sources.** Read the article. List every Statistics Canada table number in its source notes, with the measures, geography and period each one feeds.
 2. **Pull the new data.** For each table, fetch the latest values with MapleStats. Note the release date. Read the table's revision notes and The Daily release for the period.
 3. **Compare.** Build a short table in the chat: each figure in the article, the old value, the new value, and the change. Include revised values for earlier years, not only the new period. Check whether the new release revised history, rebased a series or changed a definition.
-4. **Update the article.** Replace the numbers, periods, rankings and headline wording that changed. Use the revised series everywhere. Follow `economic-statistics-insights` for percent and percentage points, rounding, source notes and revision wording. If a finding reversed (a ranking, a direction), tell the user before rewriting the text around it.
-5. **Update figures and notes.** Update figure titles, periods and source notes. Say which charts need to be rebuilt.
-6. **Offer the code.** MapleStats can return R, Python, Stata or Julia code that pulls the same data (`reproduce_code`). Offer it, and give R by default.
+4. **Recalculate.** Before editing, use a tool to recalculate every change, share, ratio and ranking from the table values. Calculate from unrounded values and round at the end. If a result does not match the article's published figure for the old period, tell the user.
+5. **Update the article.** Replace the numbers, periods, rankings and headline wording that changed. Use the revised series everywhere. Follow `economic-statistics-insights` for percent and percentage points, rounding, source notes and revision wording. If a finding reversed (a ranking, a direction), tell the user before rewriting the text around it.
+6. **Update figures and notes.** Update figure titles, periods and source notes. Say which charts need to be rebuilt.
+7. **Offer the code.** MapleStats can return R, Python, Stata or Julia code that pulls the same data (`reproduce_code`). Offer it, and give R by default.
 
 ## Rules
 
