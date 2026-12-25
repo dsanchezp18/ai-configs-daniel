@@ -16,7 +16,7 @@ Para Instagram, seguir también `references/platform-spec.md` de `lide-social-pa
 
 ## Reglas de seguridad y autorización
 
-- Ninguna cuenta hace repost, “Repost”, “Share” ni compartido de un post, nunca; solo like (pedido de Daniel, 21 de diciembre de 2026). Esto incluye a `@elquantificador` con su propio post en Instagram y X y el “Share now” de Facebook. Reemplaza las reglas anteriores de self repost.
+- Solo El Quantificador y LIDE hacen repost (pedido de Daniel, 25 de diciembre de 2026). Las demás cuentas, incluida Bridges to the Future, solo dan like. Los pasos y límites están en la sección 4 de `SKILL.md`.
 - Las reacciones son interacciones públicas. Requieren la confirmación aplicable al alcance concreto de la campaña.
 - La autorización para interactuar no autoriza a publicar contenido nuevo.
 - No guardar ni reproducir contraseñas, códigos OTP, códigos de seguridad o datos de recuperación.
@@ -78,7 +78,7 @@ Publicar requiere una autorización independiente y explícita.
 ### Qué no hacer en X
 
 - No pulsar “New post”, “Post” o “Post all”.
-- No pulsar “Repost” ni “Share” (pedido de Daniel, 21 de diciembre de 2026).
+- No pulsar “Repost” desde otra cuenta que no sea `@ElQuantificador` o `@LaboratorioLIDE` (pedido de Daniel, 25 de diciembre de 2026).
 - No elegir “Quote”.
 - No cargar imágenes.
 - No escribir respuestas, comentarios ni publicaciones nuevas.
@@ -92,7 +92,7 @@ LinkedIn no puede interactuar directamente con el hilo de X. El agente debe trab
 3. Comprueba que el texto, el enlace, los hashtags y las imágenes coincidan con el paquete.
 4. Si la publicación todavía no existe, detenerse. Publicar requiere una autorización independiente y explícita.
 5. Si el alcance confirmado es solo de interacción, añade la reacción solicitada.
-6. No uses “Repost” ni compartas la publicación (pedido de Daniel, 21 de diciembre de 2026). No agregues comentarios propios.
+6. Haz “Repost” inmediato, sin texto, solo desde las páginas El Quantificador y LIDE (pedido de Daniel, 25 de diciembre de 2026). No agregues comentarios propios.
 7. Si la reacción ya está seleccionada, no vuelvas a pulsarla.
 8. Verifica el resultado desde la publicación y, cuando esté disponible, desde la actividad del perfil o página.
 9. No abrir “Start a post”, no crear una copia y no adjuntar archivos fuera de lo indicado en LIDE Social.
@@ -107,7 +107,7 @@ Facebook no puede interactuar directamente con el hilo de X. El agente debe trab
 3. Comprueba que el texto, el enlace, los hashtags y las imágenes coincidan con el paquete.
 4. Si la publicación todavía no existe, detenerse. Publicar requiere una autorización independiente y explícita.
 5. Si el alcance confirmado es solo de interacción, añade la reacción solicitada.
-6. No pulses “Share” ni “Share now” (pedido de Daniel, 21 de diciembre de 2026).
+6. Pulsa “Share now” solo desde las páginas El Quantificador y LIDE (pedido de Daniel, 25 de diciembre de 2026).
 7. Si la reacción ya está activa, no vuelvas a pulsarla.
 8. Verifica la reacción desde el perfil o página correspondiente.
 9. No abrir “Create post”, no publicar una copia y no añadir comentarios no solicitados.
@@ -133,7 +133,7 @@ Facebook no puede interactuar directamente con el hilo de X. El agente debe trab
 2. Confirmar autor y contenido antes de interactuar.
 3. Para cambiar de identidad, usar Más > Switch accounts y elegir `@laboratoriolide` o `@newdimensions_ec` de la lista. Si en lugar de la lista aparece un formulario de inicio de sesión, la cuenta no está guardada en ese Chrome: cerrar el formulario sin escribir nada y avisar a Daniel en ese momento, como dice la sección 4 de `SKILL.md` (Instagram y X: revisa las cuentas antes de empezar).
 4. Aplicar Like solo cuando no esté activo. `Unlike` confirma el Like activo.
-5. No usar Repost ni compartir el post desde ninguna cuenta (pedido de Daniel, 21 de diciembre de 2026).
+5. Hacer Repost solo desde `@elquantificador` y `@laboratoriolide` (pedido de Daniel, 25 de diciembre de 2026). Es un interruptor: comprobar antes que no esté hecho.
 6. Antes de cambiar de identidad, `@elquantificador` da Like a su propio post (pedido de Daniel del 6 de diciembre de 2026). La cuenta autora puede no retener un Like propio: recargar el post y, si el control volvió a `Like`, pulsar una vez más. Si sigue sin quedar, no registrarlo como completado y ponerlo en la primera línea del reporte. En un post de `@laboratoriolide`, `@elquantificador` también da Like.
 7. Si un Like no cambia de estado tras una comprobación fresca de la interfaz, no insistir ni reportarlo como terminado. Registrar la acción como no completada y el motivo.
 

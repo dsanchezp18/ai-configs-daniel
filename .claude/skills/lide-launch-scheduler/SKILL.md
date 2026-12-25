@@ -100,11 +100,11 @@ Datos y permiso de cada tarea:
   material de la carpeta, y escribir `enlaces.json`. Sin likes ni Bluesky.
 - **8:00, Bluesky y amplificación.** La frase con que empieza el post.
   Permiso: un post en Bluesky, salvo que Daniel lo excluya o sea imposible,
-  likes con las cuentas de la sección 4, y un aviso a Daniel con
+  likes y reposts con las cuentas de la sección 4, y un aviso a Daniel con
   PushNotification si en Instagram o X falta alguna cuenta. El prompt pide
-  empezar por Instagram y X. Nada de "Repost", "Quote", "Share",
-  comentarios ni borrados: ninguna cuenta comparte los posts (pedido de
-  Daniel, 21 de diciembre de 2026).
+  empezar por Instagram y X. También da permiso para el repost, solo desde
+  El Quantificador y LIDE (pedido de Daniel, 25 de diciembre de 2026). Nada
+  de "Quote", comentarios ni borrados.
 - **9:00, enlace de LinkedIn.** Los Chart ID, la ruta del archivo de la
   página y los nombres de las ramas (`catalogo-linkedin-<n>` y
   `linkedin-viz-<n>`). Permiso: un PR en cada repo, mergeado tras el CI. Sin
