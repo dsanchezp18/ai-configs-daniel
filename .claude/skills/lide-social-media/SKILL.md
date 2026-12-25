@@ -1,6 +1,6 @@
 ---
 name: lide-social-media
-description: "Publicar, corregir y amplificar los posts de El Quantificador y LIDE en LinkedIn, X, Instagram, Facebook, Threads y Bluesky a partir del paquete que deja lide-social-package. Publica con el navegador, da likes desde las otras cuentas (nunca reposts ni compartidos), corrige posts y actualiza los enlaces en el sitio y el catálogo. No redacta textos ni hace artes: eso lo hace lide-social-package."
+description: "Publicar, corregir y amplificar los posts de El Quantificador y LIDE en LinkedIn, X, Instagram, Facebook, Threads y Bluesky a partir del paquete que deja lide-social-package. Publica con el navegador, da likes desde las otras cuentas y reposts solo desde El Quantificador y LIDE, corrige posts y actualiza los enlaces en el sitio y el catálogo. No redacta textos ni hace artes: eso lo hace lide-social-package."
 ---
 
 # Redes sociales de El Quantificador y LIDE
@@ -110,14 +110,30 @@ página ya está en línea (con `lide-web-review`, o viendo que la URL responde
   no salieron). Las claves son `linkedin`, `linkedin_urn`, `facebook`,
   `instagram`, `x`, `threads` y `bluesky`. Otras tareas leen ese archivo.
 
-## 4. Likes
+## 4. Likes y reposts
 
-Regla fija (pedido de Daniel, 21 de diciembre de 2026): ninguna cuenta hace
-repost, "Repost", "Share" ni compartido de un post, nunca. Solo like. Esto
-incluye a El Quantificador con su propio post en Instagram y X y el "Share
-now" de Facebook. Reemplaza las reglas de self repost del 6, 7 y 9 de
-diciembre de 2026. Los posts anteriores al 21 de diciembre tienen reposts: no
-los tomes como modelo.
+Regla fija (pedido de Daniel, 24 y 25 de diciembre de 2026): además del like,
+El Quantificador y LIDE hacen repost de los posts, sean de El Quantificador o
+de LIDE. Ninguna otra cuenta hace repost: ni Bridges to the Future, ni New
+Dimensions, ni los perfiles personales (LIDE Community Management, CM Lide).
+Esas solo dan like. Reemplaza la regla de solo likes del 21 de diciembre de
+2026.
+
+| Red | Cuentas que hacen repost | Botón |
+|---|---|---|
+| LinkedIn | Páginas El Quantificador y LIDE | "Repost" inmediato, sin texto |
+| Facebook | Páginas El Quantificador y LIDE | "Share now", a la propia página |
+| Instagram | elquantificador, laboratoriolide | "Repost" |
+| X | @ElQuantificador, @LaboratorioLIDE | "Repost", solo el primer post del hilo |
+
+- El repost es un interruptor: si ya está hecho, pulsarlo lo quita. Antes de
+  pulsar, comprueba que esa cuenta no lo tenga (lista de reposts en X,
+  actividad de la página en LinkedIn y Facebook, avatar con el ícono morado
+  en Instagram). Después, comprueba que quedó.
+- Nunca uses "Quote" ni "Repost with your thoughts", ni agregues texto. Si la
+  red solo ofrece eso para esa cuenta o ese post, no lo hagas y dilo en el
+  reporte.
+- Si el prompt de una tarea dice "sin repost", manda el prompt.
 
 Primero encuentra cada post publicado y guarda su enlace:
 
@@ -146,8 +162,8 @@ ni lo adelantes: omite esa red y dilo en el reporte.
   primero, con El Quantificador como cuenta activa, antes de cambiar a las
   otras cuentas (pedido de Daniel del 7 de diciembre de 2026). Si ya tiene
   like, no lo quites.
-- No pulses "Repost", "Quote", "Share" ni "Share now", aunque estén a la
-  vista, y no agregues comentarios.
+- No pulses "Quote" y no agregues comentarios. "Repost" y "Share now", solo
+  desde El Quantificador y LIDE.
 - Threads y Bluesky no se amplifican.
 - En un hilo de X, da like a cada post del hilo (el primero, el del
   artículo y el de la promoción).
@@ -161,8 +177,7 @@ ni lo adelantes: omite esa red y dilo en el reporte.
   retiene su propio like: recarga el post y, si el botón volvió a "Like",
   pulsa una vez más. Si sigue sin quedar, no lo cuentes como hecho y ponlo en
   la primera línea del reporte.
-- Reglas fijas de self like (Daniel, 9 de diciembre de 2026; sin repost desde
-  el 21 de diciembre de 2026): en Instagram, @elquantificador siempre da like
+- Reglas fijas de self like (Daniel, 9 de diciembre de 2026): en Instagram, @elquantificador siempre da like
   a su propio post, nunca se omite. En LinkedIn, la página El Quantificador da
   like a su propio post. Toda tarea de amplificación de un post de El
   Quantificador debe listar estos dos pasos.
