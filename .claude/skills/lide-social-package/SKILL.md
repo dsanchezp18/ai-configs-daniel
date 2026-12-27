@@ -30,6 +30,13 @@ Archivos de apoyo:
 
 ## 2. Texto
 
+Toda publicación nueva de El Quantificador con una página de destino lleva
+UTM por red y campaña. Aplica las reglas de `Campaign links for El
+Quantificador` en `references/platform-spec.md` antes de redactar. Registra
+la campaña y el enlace de cada red al inicio de `textos.md`; para Instagram,
+fuera del caption. El boletín usa `utm_source=newsletter` y
+`utm_medium=email`. No modifiques enlaces externos ni publicaciones ya hechas.
+
 Sigue `references/platform-spec.md`. Lo esencial:
 
 - Di qué significa el gráfico, no todo lo que contiene. Abre con el hallazgo.
@@ -55,8 +62,8 @@ Reglas por red:
 | X | 280 caracteres ponderados por post, un tema por post en hilos | Sí (cuenta como 23) | 0 a 2 |
 | Instagram | 50 a 120 palabras, un solo texto aunque sea carrusel | Nunca. Usa "link en la bio" | 3 a 5, máximo 5, al final |
 | Facebook | 70 a 160 palabras | Sí, el enlace directo va aquí | 0 a 3 |
-| Threads | Hasta 500 caracteres; mejor 200 a 400 | Opcional, enlace completo | 0 a 1 |
-| Bluesky | Hasta 300 caracteres, el enlace cuenta completo | Opcional | 0 a 2 |
+| Threads | Hasta 500 caracteres; mejor 200 a 400 | Enlace con UTM si hay página | 0 a 1 |
+| Bluesky | Hasta 300 caracteres, el enlace cuenta completo | Enlace con UTM si hay página | 0 a 2 |
 
 X, Threads y Bluesky van en todos los paquetes, salvo que Daniel diga lo
 contrario. Bluesky no se puede programar
@@ -164,7 +171,8 @@ El paquete lleva:
   `2_<nombre>_v.jpg`...).
 - El PDF del carrusel para LinkedIn, con el título que debe llevar.
 - Al inicio de `textos.md`, en pocas líneas: la fecha y hora de publicación,
-  el enlace del artículo o la página, si laboratoriolide va como colaborador
+  el enlace canónico del artículo o la página, la campaña UTM y los enlaces
+  con UTM por canal (incluido el de Instagram fuera del caption), si laboratoriolide va como colaborador
   en Instagram y cómo se escribe la mención de LinkedIn.
 
 `lide-social-media` copia los textos tal cual. Si algo cambia, cámbialo en la
@@ -177,7 +185,9 @@ Antes de entregar el paquete, sigue este orden:
 1. Esta skill escribe los textos.
 2. `humanize` quita las frases típicas de IA.
 3. `proofread` corrige errores. Va al final porque solo cambia errores.
-4. Vuelve a correr los validadores de X e Instagram.
+4. Vuelve a correr los validadores de X e Instagram. Comprueba que los enlaces
+   con UTM conservan la campaña y la fuente por red y que Threads y Bluesky
+   caben con esos enlaces.
 
 Los textos no llevan notas internas, comentarios para el editor, marcadores
 pendientes ni advertencias que nadie pidió. Las dudas y los puntos que no
