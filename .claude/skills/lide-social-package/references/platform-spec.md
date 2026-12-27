@@ -32,6 +32,52 @@ Avoid:
 
 Write Spanish naturally for Ecuador. Do not use Rioplatense forms or vocabulary.
 
+## Campaign links for El Quantificador
+
+For every new El Quantificador publication with a website destination, use
+the direct page URL with UTM parameters. Apply this to visualizations,
+articles, announcements, courses and newsletters. GoatCounter uses
+`utm_source` and `utm_campaign` to identify campaign traffic
+(https://www.goatcounter.com/help/campaigns).
+
+- Set `utm_source` to the actual channel: `linkedin`, `facebook`, `x`,
+  `instagram`, `threads`, `bluesky` or `newsletter`.
+- Set `utm_medium=social` for social networks and `utm_medium=email` for
+  newsletters.
+- Use one stable `utm_campaign` across channels for the same content:
+  `viz-67` for visualization 67, `articulo-2026-12-27-tema` for an article,
+  or `curso-2027-01-tema` for a course. Use the real catalog ID or date and
+  slug, lowercase ASCII, with hyphens. Reuse that ID for later reposts of
+  the same content. For a different destination or initiative, use its own
+  campaign.
+- Example (illustrative):
+  `https://elquantificador.org/visualizaciones?utm_source=linkedin&utm_medium=social&utm_campaign=viz-67`.
+  Use the actual content page, not the example or a generic landing page,
+  when the direct page is available.
+- Use URL parsing to preserve existing non-UTM query parameters and
+  fragments. Replace existing UTM values for the intended channel rather
+  than adding duplicates. Apply tags only to links to
+  `elquantificador.org` (including its www subdomain). Keep links to
+  external sources and registration services unchanged, as well as all
+  canonical URLs, internal navigation and social post permalinks.
+- Include the tagged website link in LinkedIn, Facebook, X, Threads and
+  Bluesky when there is a relevant published page. Shorten the copy first
+  to fit the platform limits; do not omit the UTM for character count.
+  If the direct link cannot fit, attach it as a reply in the same thread.
+- Instagram captions never include URLs. In `textos.md`, prepare the tagged
+  destination separately for a Story link sticker or content-specific bio
+  link. Do not overwrite a standing bio link without authorization.
+  An evergreen bio link can use `utm_campaign=bio`, but it cannot attribute
+  traffic to an individual post. Use a generic bio CTA only if the page
+  is actually reachable from the bio. If no clickable link can be placed,
+  report Instagram as not tracked for that content.
+- Before delivery, check the actual URLs and channel labels. Preserve the
+  UTM links during proofreading and count the final X, Threads and Bluesky
+  texts, including the final URLs. In `textos.md`, record the campaign ID
+  and links by channel outside the captions. For a newsletter, use its
+  tagged link in the email body.
+- The rule applies to new and not-yet-published packages, not past posts.
+
 ## 2. LinkedIn
 
 ### Purpose
@@ -50,7 +96,7 @@ Give the fullest social explanation while staying compact. The chart should carr
 - Use bullets only when they materially improve comparison.
 - If using hashtags, prefer 1-3 relevant tags. Do not append a generic hashtag cloud.
 - Keep New Dimensions or another promotion outside the analytical body whenever possible. If the user wants it attached, use a clearly separate final paragraph or recommend it as a comment.
-- If an article URL is supplied, a direct link is acceptable and usually useful.
+- If a Quanti article URL is supplied, include its LinkedIn UTM link.
 
 ## 3. X / Twitter
 
@@ -166,7 +212,7 @@ A short, conversational version of the finding for the Threads audience. It is p
 ### Rules
 - Maximum 500 characters per post. Aim for 200-400.
 - Usually one post. Use a short thread only when the package has more than two charts.
-- A link is allowed but optional. If the post links, use the full article URL.
+- Include the full article URL with Threads UTM when a Quanti article exists.
 - 0-1 hashtag. Threads shows one topic tag per post.
 - Do not copy the X or Instagram text. Write it for Threads.
 - Up to 10 images per post. Use the same images and order as Instagram.
@@ -180,7 +226,7 @@ A short version of the finding for the Bluesky audience. Bluesky posts cannot be
 - Hard limit: 300 characters per post, counting a link at its full length. Aim for 220-280.
 - Up to 4 images per post.
 - Every image needs alt text. Write it in `textos.md`, one line per image: the chart type, what it shows and one or two key values.
-- A link is optional. If the full URL does not fit, use the short form `elquantificador.org/visualizaciones` and keep the finding.
+- Include the direct Quanti page URL with Bluesky UTM when available. Shorten the text to fit; if necessary, put the tagged link in a reply.
 - 0-2 hashtags.
 - Do not copy the X text. Bluesky does not count links as 23 characters.
 
