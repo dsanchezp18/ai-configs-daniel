@@ -57,6 +57,19 @@ Si el texto enlaza a una página del sitio, comprueba antes de publicar que la
 página ya está en línea (con `lide-web-review`, o viendo que la URL responde
 200). Una vista previa rota de LinkedIn o Facebook queda en caché.
 
+Antes de publicar un paquete nuevo de El Quantificador, verifica los enlaces
+con UTM de cada red según `lide-social-package/references/platform-spec.md`:
+`utm_source` corresponde a la red actual, `utm_medium=social` y
+`utm_campaign` corresponde al contenido. Comprueba que el destino abre la
+página correcta con los parámetros. Si faltan UTM o están mal, corrige el
+paquete con `lide-social-package` antes de publicar, también si estaba
+preparado o programado pero aún no salió. No reedites posts anteriores.
+En Instagram no pegues URL en el caption. Usa el enlace preparado de la
+Story o de la bio si está autorizado y verifica que esté activo. No cambies
+un enlace fijo de la bio sin autorización. Reporta si no fue posible medir
+Instagram por publicación. Los enlaces de `enlaces.json` y del catálogo
+siguen siendo los permalinks de los posts, sin UTM.
+
 ## 3. Publicar
 
 - Publica siempre desde El Quantificador, nunca desde LIDE.
