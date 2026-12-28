@@ -62,7 +62,8 @@ página ya está en línea (con `lide-web-review`, o viendo que la URL responde
 - Publica siempre desde El Quantificador, nunca desde LIDE.
 - Usa en cada red la versión de imagen que le toca: vertical (`_v`,
   1080 × 1350) en Instagram, Threads y LinkedIn; horizontal (`_h`,
-  1920 × 1080) en Facebook, X y Bluesky. Si falta la horizontal, pídela a
+  1920 × 1080) en Facebook, X y Bluesky. En Facebook, si el paquete trae la
+  versión `_fb`, usa esa. Si falta la horizontal, pídela a
   `lide-social-package` antes de publicar en esas redes. No subas la
   vertical a Facebook.
 - Instagram: laboratoriolide va como colaborador solo en los posts que
@@ -78,7 +79,11 @@ página ya está en línea (con `lide-web-review`, o viendo que la URL responde
   (autocompletar "Ecuadorian Development Research Lab (LIDE)"). No uses el
   editor colaborativo del feed: al adjuntar un documento cambia el autor a la
   cuenta personal.
-- X: hasta 4 imágenes por post.
+- X y Bluesky: una sola imagen por post, nunca más de una (Daniel, 28 de
+  diciembre de 2026). Con dos o más, las dos redes las recortan y hay que
+  hacer clic para verlas. Si hay varias imágenes, cada una va en su propio
+  post del hilo. Si el paquete trae más de una para un post, no lo publiques
+  así: pide a `lide-social-package` el hilo corregido.
 - Threads: publica desde https://www.threads.com/ con @elquantificador, un
   post nuevo con el texto de Threads y las imágenes en el mismo orden que
   Instagram. No uses la publicación simultánea desde Instagram: el texto de
@@ -92,8 +97,8 @@ página ya está en línea (con `lide-web-review`, o viendo que la URL responde
   `<input type="file">` en la página, sube las imágenes ahí con
   `file_upload` y pégalas en el campo de texto con un evento `paste` que
   lleve los archivos en `clipboardData`. Revisa que cada imagen quede una
-  sola vez: a veces el pegado la agrega dos veces. Sube hasta 4 imágenes en
-  orden. Pon
+  sola vez: a veces el pegado la agrega dos veces. Sube una sola imagen por
+  post; para las demás, agrega posts al hilo con el botón "+". Pon
   a cada imagen su texto alternativo de `textos.md` con el botón ALT. Pega
   el texto (máximo 300 caracteres; el contador no debe ponerse rojo) y
   publica una vez. La URL es

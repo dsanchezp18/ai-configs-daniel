@@ -52,11 +52,11 @@ Reglas por red:
 | Red | Largo | Enlaces | Hashtags |
 |---|---|---|---|
 | LinkedIn | 80 a 180 palabras | Sí, enlace completo | 0 a 3 |
-| X | 280 caracteres ponderados por post, un tema por post en hilos | Sí (cuenta como 23) | 0 a 2 |
+| X | 280 caracteres ponderados por post, un tema y una sola imagen por post | Sí (cuenta como 23) | 0 a 2 |
 | Instagram | 50 a 120 palabras, un solo texto aunque sea carrusel | Nunca. Usa "link en la bio" | 3 a 5, máximo 5, al final |
 | Facebook | 70 a 160 palabras | Sí, el enlace directo va aquí | 0 a 3 |
 | Threads | Hasta 500 caracteres; mejor 200 a 400 | Opcional, enlace completo | 0 a 1 |
-| Bluesky | Hasta 300 caracteres, el enlace cuenta completo | Opcional | 0 a 2 |
+| Bluesky | Hasta 300 caracteres por post, una sola imagen por post, el enlace cuenta completo | Opcional | 0 a 2 |
 
 X, Threads y Bluesky van en todos los paquetes, salvo que Daniel diga lo
 contrario. Bluesky no se puede programar
@@ -115,6 +115,14 @@ Más información: elquantificador.org/talleres
   las mismas artes en 1920 × 1080 para Facebook, X y Bluesky. Si el post solo
   lleva gráficos del repo (PNG 4 × 5), haz además una portada horizontal de
   1920 × 1080 para Facebook, X y Bluesky.
+- X y Bluesky llevan una sola imagen por post (Daniel, 28 de diciembre de
+  2026). Un carrusel de 3 artes es un hilo de 3 posts, cada uno con su texto y
+  su arte.
+- Facebook recorta los artes horizontales arriba y abajo cuando el post lleva
+  dos: los muestra en 2:1. Deja libres por lo menos 80 px arriba y 80 px abajo,
+  sin texto, logos ni bordes. Si el arte horizontal no los tiene, guarda para
+  Facebook una versión `_fb.jpg` de 1920 × 1080 con el contenido al 90 % sobre
+  fondo blanco.
 - Colores de El Quantificador: azul #006b8f (oscuro #00566f), rojo de
   categoría #a8363d. Colores del logo: cian #00a1cb, rojo #d54d54, naranja
   #ef9f4e, pizarra #647a8f. Letra Open Sans.
@@ -147,8 +155,9 @@ Guarda todo en `C:\Users\Daniel\Documents\GitHub\quantificador\.claude\paquetes\
 `<tema>` corto y en minúsculas (por ejemplo `viz-60-fiestas-quito`):
 
 - `textos.md`: el texto exacto de cada red, cada uno bajo un título con el
-  nombre de la red y entre `--- inicio ---` y `--- fin ---`. El hilo de X va
-  como posts separados, cada uno con su número.
+  nombre de la red y entre `--- inicio ---` y `--- fin ---`. Los hilos de X y Bluesky van
+  como posts separados, cada uno con su número y con una sola imagen. Indica
+  en cada post qué archivo lleva.
 - Las imágenes en JPG, numeradas en el orden de publicación
   y con la versión al final (`1_<nombre>_v.jpg`, `1_<nombre>_h.jpg`,
   `2_<nombre>_v.jpg`...).

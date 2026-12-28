@@ -61,6 +61,7 @@ Do not rely on Premium long-form posting unless explicitly requested.
 
 ### Thread architecture
 Use one substantive job per tweet.
+Attach at most one image per tweet. Extra images go in their own tweets of the thread.
 
 #### Two-chart default
 - Tweet 1: Chart A finding + brief interpretation.
@@ -75,7 +76,7 @@ Use one substantive job per tweet.
 
 #### Three or more charts
 - Normally one tweet per chart, then one metadata tweet, then optional promotion.
-- If two charts make the same point, combine only when the resulting tweet remains clear and <=280 weighted characters.
+- If two charts make the same point, keep one chart or give each its own tweet. Never attach two images to one tweet.
 - Do not exceed 6 analytical/metadata tweets without a clear reason. Compress or prioritize instead.
 
 ### Content rules
@@ -178,11 +179,11 @@ A short version of the finding for the Bluesky audience. Bluesky posts cannot be
 
 ### Rules
 - Hard limit: 300 characters per post, counting a link at its full length. Aim for 220-280.
-- Up to 4 images per post.
 - Every image needs alt text. Write it in `textos.md`, one line per image: the chart type, what it shows and one or two key values.
 - A link is optional. If the full URL does not fit, use the short form `elquantificador.org/visualizaciones` and keep the finding.
 - 0-2 hashtags.
 - Do not copy the X text. Bluesky does not count links as 23 characters.
+- Attach at most one image per post. Extra images go in their own posts of the thread.
 
 ## 8. Attribution and institutional hierarchy
 
